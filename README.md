@@ -1,5 +1,5 @@
 ### Extracting narratives from visual data
-<img width="618" height="568" alt="traveling_narr_cop_m" src="https://github.com/user-attachments/assets/00ff0540-9f61-4272-a419-746f8ecf756c" />
+<img width="618" height="568" alt="traveling_narr_cop_m" scripts="https://github.com/user-attachments/assets/00ff0540-9f61-4272-a419-746f8ecf756c" />
 
 This repo contains all the code used for interpreting images with corresponding text and extracting narratives. 
 The main logic is invoked by the 'main.py' script. 
@@ -8,16 +8,16 @@ The main logic is invoked by the 'main.py' script.
 ### Usage
 The pipeline consists of two stages:
 
-1. Description generation to interpret the images and corresponding text using a VLLM.
-2. Narrative extraction to preprocesses the generated descriptions, clusters phrases, and constructs narrative graphs.
+1. Description generation: interpret the images and corresponding text using a VLLM.
+2. Narrative extraction: preprocess the generated descriptions, clusters noun phrases and verbs, and constructs narrative graphs.
 
 The two stages require separate environments because they use different versions of `transformers`.
 
-**1. Create different conda environments for description generation and narrative extraction**
+**1. Create different virtual environments for description generation and narrative extraction**
 
 Steps for both environments should be run separately
 
-**1.1 Create the conda environments with Python 3.12**
+**1.1 Create the virtual environments with Python 3.12**
 
 python3.12 -m venv .visnarr_descriptions
 
@@ -35,11 +35,11 @@ source .visnarr_narratives/bin/activate
 
 **1.3 Install all packages with pip in the same venv**
 
-python -m pip install -r requirements_descriptions.txt
+python -m pip install -r requirements_description.txt
 
 or
 
-python -m pip install -r requirements_narratives.txt
+python -m pip install -r requirements_narrative.txt
 
 **1.4 Install spacy model**
 
@@ -51,9 +51,9 @@ Depending on the stage different arguments should be passed.
 
 **2.1 Description generation**
 
-conda activate visnarr_descriptions
+python scripts/main.py --stage description --input_file <input_file>
 
-python src/main.py --stage description --input_file <input_file>
+For usage with example data, use <input_file> is data/data.tsv 
 
 | Argument              | Description                                                    | Default             |
 | --------------------- | -------------------------------------------------------------- | ------------------- |
@@ -62,17 +62,17 @@ python src/main.py --stage description --input_file <input_file>
 | `-o`, `--output-dir`  | Directory where generated files are saved.                     | `output_narratives` |
 | `-m`, `--model`       | Vision-language model to use. Currently `gemma` or `gpt`.      | `gemma`             |
 | `-p1`, `--prompt1`    | Prompt used for the first description step.                    | `''`                |
+|                       | Can also be changed in scripts\generate_description\config.py      |                     |
 | `-p2`, `--prompt2`    | Prompt used for the second description step.                   | `''`                |
+|                       | Can also be changed in scripts\generate_description\config.py      |                     |
 | `-c`, `--credentials` | File containing OpenAI credentials when using GPT.             | `openai_api.txt`    |
 | `-t`, `--max_tokens`  | Maximum number of tokens generated in the descriptions.        | `2000`              |
-| `-u`, `--limit`       | Maximum number of images to annotate. Use `-1` for all images. | `-1`                |
-| `-s`, `--split`       | Process only odd (`o`) or even (`e`) numbered files.           | `none`              |
 
 **2.2 Narrative extraction**
 
-conda activate visnarr_narratives
+python scripts/main.py --stage narrative --input_file <input_file> --description_input_file <descriptions_input_file>
 
-python src/main.py --stage narrative --input_file <input_file> --description_input_file <descriptions_input_file>
+For usage with example data, use <input_file> data/data.tsv and <descriptions_input_file> data/prompt_with_text_step2.tsv
 
 | Argument                          | Description                                                                                                                    | Default             |
 | --------------------------------- | ------------------------------------------------------------------------------------------------------------------------------ | ------------------- |
@@ -82,7 +82,6 @@ python src/main.py --stage narrative --input_file <input_file> --description_inp
 | `-o`, `--output-dir`              | Directory where generated files are saved.                                                                                     | `output_narratives` |
 | `-n`, `--n_processes`             | Number of processes used by spaCy's `nlp.pipe()`.                                                                              | `1`                 |
 |                                   | Use `1` for single-process execution or `-1` to use all available CPU cores.                                                   |                     |    
-
 
 For both stages, additional alterations can be made in the config.py files.
 

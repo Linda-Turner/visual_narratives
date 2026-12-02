@@ -10,8 +10,14 @@ src/plot_communities/
 src/old_code/
 src/viz_graph_exp/
 src/clustering/clustering_tests.py
-.venv
-/output_narratives/*
-/data/*
+.visnarr_narratives
+.description_venv312
+/test/
+/data_private/
 *~
 .#*
+/Annotations/
+/annotation_narrative/
+/Annotations_personal/
+/lib/
+Visual_Narrative_Annotations.zip

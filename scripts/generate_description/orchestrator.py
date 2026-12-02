@@ -15,7 +15,7 @@ def two_step_descriptions(
         outfile_step2: str,
         prompt_step1: str,
         prompt_step2: str,
-        credentials, 
+        credentials = None, 
         max_tokens: int = 2000,
         limit: int = -1,
         split: str = None
@@ -54,6 +54,7 @@ def two_step_descriptions(
     print("Prompt generation started...")
     if model == "gemma":
         gemma_model, processor, device = gemma.load_gemma_model("google/gemma-4-E2B-it")
+        cred = None
     elif model == "gpt":
         file = open(credentials, "r")
         api_key = file.readline().strip()
@@ -71,13 +72,13 @@ def two_step_descriptions(
     print("Generating step1 descriptions...")
     process_step(model=model, input_df=input_df, image_dir=image_dir, outfile=outfile_step1, 
                  processed=processed_step1, prompt=prompt_step1, step=1,
-                 credentials=credentials, processor=processor, gemma_model=gemma_model, device=device, 
+                 credentials=cred, processor=processor, gemma_model=gemma_model, device=device, 
                  max_tokens=max_tokens, limit=limit, split=split)
     descriptions_step1 = pd.read_csv(outfile_step1, sep='\t')
     print("Generating step2 descriptions...")
     process_step(model=model, input_df=input_df, image_dir=image_dir, outfile=outfile_step2, 
                  processed=processed_step1_2, prompt=prompt_step2, step=2, descriptions_step1=descriptions_step1,
-                 credentials=credentials, processor=processor, gemma_model=gemma_model, device=device, 
+                 credentials=cred, processor=processor, gemma_model=gemma_model, device=device, 
                  max_tokens=max_tokens, limit=limit, split=split)
     print("Two-step description generation complete!")
 
@@ -225,53 +226,3 @@ def process_step(
                 print(f"[WARNING] Could not process {image_path}: {err}",flush=True)
     outfile_handle.close()
     print(f"Step {step} complete: {count} images processed")
-
-
-# def llava(image_path, model, processor, prompt, max_tokens):
-#     image = Image.open(image_path).convert("RGB")
-
-#     conversation = [
-#         {
-#             "role": "user",
-#             "content": [
-#                 {"type": "image"},
-#                 {
-#                     "type": "text",
-#                     "text": prompt
-#                 }
-#             ],
-#         }
-#     ]
-
-#     prompt = processor.apply_chat_template(
-#         conversation,
-#         add_generation_prompt=True,
-#         tokenize=False
-#     )
-
-#     inputs = processor(
-#         images=image,
-#         text=prompt,
-#         return_tensors="pt"
-#     )
-
-#     inputs = {
-#         key: value.to(model.device) if torch.is_tensor(value) else value
-#         for key, value in inputs.items()
-#     }
-
-#     generate_ids = model.generate(
-#         **inputs,
-#         max_new_tokens=max_tokens,
-#         do_sample=False
-#     )
-
-#     input_length = inputs["input_ids"].shape[1]
-#     generated_ids = generate_ids[:, input_length:]
-
-#     result = processor.batch_decode(
-#         generated_ids,
-#         skip_special_tokens=True
-#     )[0].strip()
-
-#     return result

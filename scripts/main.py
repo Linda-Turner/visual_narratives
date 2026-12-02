@@ -39,6 +39,7 @@ def describe_images(
 
     # Describe images
     df = pd.read_csv(input_file, sep="\t")
+    df["path"] = df["path"].apply(os.path.normpath)
     image_dir = os.path.commonpath(df["path"].tolist())
     description_step1_file = os.path.join(data_output_dir,'descriptions_step1.tsv')
     description_step2_file = os.path.join(data_output_dir,'descriptions_step2.tsv')

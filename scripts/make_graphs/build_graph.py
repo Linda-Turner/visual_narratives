@@ -45,7 +45,7 @@ def create_graph(
     node2metadata = defaultdict(lambda: {'sentence_ids': set(), 'media_ids': set()})
 
     def extract_edges(parsed_sentence, parsed_labels):
-        end = len(parsed_labels) - 1  # last token is "."
+        end = len(parsed_labels)
         i = 0
         while i < end:
             j = i + 1
