@@ -192,10 +192,14 @@ def create_and_save_graph(
     if df.empty:
         print("Warning: Empty dataframe, skipping...")
         return 
-    
+
+    if only_verbs_labels:
+        addition = "draw"
+    else:
+        addition = "additional_info"
     graph = create_graph(df, only_verbs_labels=only_verbs_labels)
     print('Graph created with', len(graph.nodes), 'nodes and', len(graph.edges), 'edges.')
-    output_path = os.path.join(output_dir, f'graph_{event_type}_{user_type}.json')
+    output_path = os.path.join(output_dir, f'graph_{event_type}_{user_type}_{addition}.json')
     save_graph_to_json(graph, path=output_path)
     print('Graph saved to:', output_path)
     

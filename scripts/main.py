@@ -51,28 +51,21 @@ def describe_images(
     print(f"Descriptions saved to: {description_step2_file}")
 
 
-def build_visual_narratives(
-        input_file: str, 
-        output_dir: str, 
+def preprocess_and_cluster(
         description_input_file:str, 
+        output_dir: str, 
         n_processes: int
     ):
     ''' 
         Build visual narratives from generated image descriptions. 
-        The pipeline preprocesses the image descriptions, clusters verb and noun phrases, 
-        merges the processed descriptions with the original input data, and creates and saves narrative graphs. 
+        The pipeline preprocesses the image descriptions, clusters verb and noun phrases. 
         
         Args: 
-            input_file (str): Path to the original input .tsv file. The file must contain the columns 'path', 'text', 'event', and 'usr_type'. 
-                                'path' contains the path to the image. 
-                                'text' contains the text associated with the image. 
-                                'event' identifies the event or movement associated with the post. 
-                                'usr_type' identifies the type of user who posted the image. 
-            output_dir (str): Directory where the processed data, clustering results, and narrative graphs will be saved. 
             description_input_file (str): Path to the .tsv file containing the generated descriptions. The file must contain the columns 'Dir', 'ImageID', and 'Labels'. 
                                             'Dir' contains the directory containing the image. 
                                             'ImageID' contains the image filename. 
                                             'Labels' contains the generated narrative description. 
+            output_dir (str): Directory where the processed data, clustering results, and narrative graphs will be saved. 
             n_processes (int): Number of processes used by spaCy's nlp.pipe() for parallel processing. 
                                 Use 1 for a single process or -1 to use all available CPU cores. 
             '''
@@ -101,6 +94,45 @@ def build_visual_narratives(
     # # Clustering words in image descriptions
     cluster_verb_and_noun_phrases(preprocessed_df, clustering_output_dir)
 
+
+def build_visual_narratives(
+        input_file: str, 
+        output_dir: str, 
+    ):
+    ''' 
+        Build visual narratives from generated image descriptions. 
+        The pipeline merges the processed descriptions with the original input data, and creates and saves narrative graphs. 
+        
+        Args: 
+            input_file (str): Path to the original input .tsv file. The file must contain the columns 'path', 'text', 'event', and 'usr_type'. 
+                                'path' contains the path to the image. 
+                                'text' contains the text associated with the image. 
+                                'event' identifies the event or movement associated with the post. 
+                                'usr_type' identifies the type of user who posted the image. 
+            output_dir (str): Directory where the processed data, clustering results are saved. 
+            '''
+    if not os.path.exists(output_dir):
+        os.makedirs(output_dir)    
+    data_output_dir = os.path.join(output_dir, "data")
+    if not os.path.exists(data_output_dir):
+        os.makedirs(data_output_dir)
+    clustering_output_dir = os.path.join(output_dir, "clustering")
+    if not os.path.exists(clustering_output_dir):
+        os.makedirs(clustering_output_dir)
+    graphs_output_dir = os.path.join(output_dir, "graphs")
+    if not os.path.exists(graphs_output_dir):
+        os.makedirs(graphs_output_dir)
+
+    # # Read preprocessed sentences
+    preprocessed_sentences_path = os.path.join(data_output_dir ,'description_parsed_sentences.csv')
+    preprocessed_df = pd.read_csv(
+        preprocessed_sentences_path,
+        converters={
+            'parsed_labels': ast.literal_eval,
+            'parsed_sentence': ast.literal_eval
+        }
+    )
+
     # # Update image descriptions with cluster labels and merge with data 
     updated_roles_df = update_sentences_with_clusterized(preprocessed_df, clustering_output_dir)
     updated_roles_df['path'] = (updated_roles_df['Dir'].astype(str) + "/" + updated_roles_df['ImageID'].astype(str))
@@ -109,31 +141,33 @@ def build_visual_narratives(
     merged_df.to_csv(os.path.join(data_output_dir, 'processed_data.csv'), index=False)
 
     # Create narrative graph
-    event_types = merged_df['event'].unique().tolist()
-    usr_types = merged_df['usr_type'].unique().tolist()
+    event_types = [merged_df['event'].unique().tolist()[1]]
+    usr_types = [merged_df['usr_type'].unique().tolist()[1]]
     name2graph = create_and_save_multiple_graphs(merged_df, graphs_output_dir,event_types,usr_types)
+    additional_info_graphs = create_and_save_multiple_graphs(merged_df, graphs_output_dir,event_types,usr_types, only_verbs_labels=False)
+    save_additional_info(additional_info_graphs, graphs_output_dir)
 
     # Draw narrative graph
     for name, graph in name2graph.items():
         draw_graph(
             graph,
-            output_filename=os.path.join(graphs_output_dir, f'{name}_graph.html')
+            output_filename=os.path.join(graphs_output_dir, f'graph_{name}.html')
         )
 
+        
 def parse_args():
     """Parse command-line arguments."""
     parser = argparse.ArgumentParser(
         description="Generate visual narratives from an input TSV file.")
     parser.add_argument("--stage",
-        choices=["description", "narrative"],
+        choices=["description", "cluster", "narrative"],
         required=True,
-        help="Pipeline stage to run: 'descriptions' to generate image descriptions, "
+        help="Pipeline stage to run: 'descriptions' to generate image descriptions,  'cluster' to preprocess the data and cluster verbs and noun phrases,"
             "or 'narrative' to build visual narratives."
     )
 
     parser.add_argument("-i", "--input_file",
-        help="Path to the input TSV file containing at least the columns 'event', 'usr_type', and 'path', describing the images to classify.",
-        required=True)
+        help="Path to the input TSV file containing at least the columns 'event', 'usr_type', and 'path', describing the images to classify.")
     parser.add_argument("-o", "--output-dir",
         help="Directory where generated files will be saved.",
         default="output_narratives")
@@ -165,7 +199,7 @@ def parse_args():
         help='only annotate files with a numeric filename that is odd (o) or even (e)',
         default='none')
 
-    # Build Visual Narrative
+    # Cluster
     parser.add_argument("-di", "--description_input_file",
         help="Path to the description input TSV file containing at least the columns 'Dir', 'ImageID', and 'Labels', " \
                 "containing the descriptions of the images.", 
@@ -177,8 +211,12 @@ def parse_args():
         type=int)
         
     args =  parser.parse_args()
-    if args.stage == "narrative" and args.description_input_file is None:
-        parser.error("--description_input_file is required when --stage is 'narrative'")
+    if args.stage == "cluster" and args.description_input_file is None:
+        parser.error("--description_input_file is required when --stage is 'cluster'")
+    if args.stage == "narrative" and args.input_file is None:
+        parser.error("--input_file is required when --stage is 'narrative'")
+    if args.stage == "description" and args.input_file is None:
+        parser.error("--input_file is required when --stage is 'description'")
     if args.model  == "gpt" and args.credentials is None:
         parser.error("--credentials is required when --model is 'gpt'")
     return args
@@ -189,9 +227,13 @@ if __name__ == "__main__":
     if args.stage=='description':
         from generate_description.orchestrator import two_step_descriptions
         describe_images(args.input_file, args.output_dir, args.model, args.prompt1, args.prompt2, args.credentials, args.max_tokens, args.limit, args.split)
-    elif args.stage=='narrative':
+    elif args.stage=='cluster':
         from preprocessing.orchestrator import preprocess_sentences
-        from clustering.orchestrator import (cluster_verb_and_noun_phrases, update_sentences_with_clusterized)
+        from clustering.orchestrator import cluster_verb_and_noun_phrases
+        preprocess_and_cluster(args.description_input_file, args.output_dir, args.n_processes)
+    elif args.stage=='narrative':
+        from clustering.orchestrator import update_sentences_with_clusterized
         from make_graphs.build_graph import create_and_save_multiple_graphs
         from make_graphs.draw_graph import draw_graph
-        build_visual_narratives(args.input_file, args.output_dir, args.description_input_file, args.n_processes)
+        from make_graphs.additional_node_information import save_additional_info
+        build_visual_narratives(args.input_file, args.output_dir)

@@ -28,3 +28,12 @@ def read_graph_from_json(path: str) -> nx.Graph:
     with open(path, 'r') as f:
         data = json.load(f)
     return nx.node_link_graph(data, edges="edges")
+
+def sentence_ids(edge):
+    """Return sentence IDs as strings, tolerating missing/null values."""
+    return [str(value) for value in (edge.get("sentence_ids") or [])]
+
+
+def is_verb_edge(edge):
+    """Treat all Penn Treebank verb POS tags (VB, VBD, VBG, etc.) as verbs."""
+    return str(edge.get("pos", "")).startswith("VB")
