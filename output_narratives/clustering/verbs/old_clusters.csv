@@ -1,0 +1,626 @@
+label,phrases,size
+protect,"['Protecting', 'protect', 'safeguard', 'protecting', 'safeguarding', 'Safeguarding']",699
+educate,"['educate', 'Educating', 'teach', 'educating', 'Teaching']",14
+reduce,"['reduce', 'Reducing', 'reducing', 'decrease']",178
+save,"['save', 'Saving', 'saving', 'SAVE']",69
+create,"['create', 'Creating', 'generate', 'creating']",179
+encourage,"['encourage', 'Encouraging', 'urging', 'encouraging']",134
+act,"['act', 'Acting', 'Act', 'acting']",63
+Embracing,"['embracing', 'Embracing', 'embrace', 'Embrace']",14
+Choosing,"['choosing', 'Choosing', 'choose', 'selecting']",52
+recognize,"['recognize', 'Recognizing', 'recognizing']",49
+inspire,"['inspire', 'Inspiring', 'inspiring']",477
+empower,"['empower', 'Empowering', 'empowering']",42
+prevent,"['prevent', 'avoid', 'Preventing']",104
+fight,"['fight', 'fighting', 'Fighting']",310
+support,"['support', 'Supporting', 'supporting']",254
+wear,"['Wearing', 'wear', 'wearing']",23
+exploit,"['exploit', 'exploiting', 'Exploiting']",26
+use,"['use', 'Using', 'using']",251
+combat,"['combat', 'combating', 'Combating']",117
+achieve,"['achieve', 'Achieving', 'achieving']",22
+make,"['make', 'Making', 'making']",144
+raise,"['raise', 'raising', 'Raising']",209
+hold,"['hold', 'holding', 'Holding']",86
+foster,"['foster', 'Fostering', 'fostering']",56
+lead,"['lead', 'leading', 'Leading']",165
+fly,"['fly', 'Flying', 'flying']",6
+promote,"['promoting', 'promote', 'Promoting']",332
+portray,"['portray', 'depict', 'portraying']",107
+control,"['control', 'controlling', 'Controlling']",48
+adopt,"['adopt', 'Adopting', 'adopting']",19
+gather,"['gather', 'meet', 'meeting']",68
+preserve,"['Preserving', 'preserve', 'preserving']",78
+participate,"['participate', 'participating', 'Participating']",215
+Integrating,"['integrate', 'Integrating', 'integrating']",12
+stand,"['stand', 'standing', 'Standing']",48
+plant,"['plant', 'planting', 'Planting']",25
+restore,"['restore', 'Restoring', 'restoring']",19
+go,"['Going', 'go', 'going']",17
+Reconnecting,"['Reconnecting', 'reconnect', 'disconnect']",6
+implementing,"['implement', 'implementing', 'Implementing']",6
+Respecting,"['Respecting', 'respecting', 'respect']",16
+dismiss,"['dismisse', 'dismiss', 'Dismissing']",83
+Switching,"['switching', 'Switching', 'switch']",6
+develop,"['develop', 'developing', 'Developing']",9
+collect,"['collect', 'collecting', 'Collecting']",7
+prioritize,"['prioritize', 'Prioritizing', 'prioritizing']",99
+protest,"['protest', 'protesting', 'activistsH']",39
+manipulate,"['manipulate', 'manipulating', 'Manipulating']",108
+fund,"['fund', 'Funding', 'finance']",7
+challenge,"['challenge', 'Challenging', 'challenging']",76
+design,"['Designing', 'design', 'designing']",6
+ignore,"['Ignoring', 'ignoring', 'ignore']",24
+Picking,"['pick', 'Picking', 'picking']",6
+Removing,"['remove', 'removing', 'Removing']",4
+melt,"['melt', 'Melting', 'melting']",16
+eat,"['eat', 'Eating', 'eating']",8
+burn,"['burn', 'Burning', 'burning']",7
+shift,"['shift', 'Shifting', 'shifting']",4
+stay,"['stay', 'Staying', 'staying']",25
+check,"['verify', 'checking', 'check']",5
+Upgrading,"['Upgrading', 'upgrading', 'upgrade']",5
+build,"['building', 'Building', 'build']",49
+oppose,"['opposing', 'oppose', 'Opposing']",18
+change,"['change', 'changing', 'Changing']",6
+care,"['caring', 'care', 'Caring']",26
+mobilize,"['mobilizing', 'Mobilizing', 'mobilize']",45
+heal,"['Healing', 'heal', 'healing']",13
+disrupt,"['disrupting', 'disrupt', 'Disrupting']",18
+celebrate,"['celebrate', 'Celebrating', 'celebrating']",26
+rethinking,"['rethinking', 'Rethinking', 'rethink']",3
+involve,"['involve', 'involving', 'Involving']",60
+rise,"['rise', 'rising', 'risen']",5
+trusting,"['trusting', 'Trusting', 'trust']",5
+suppress,"['suppress', 'suppressing', 'suppresse']",7
+amplify,"['Amplifying', 'amplify', 'amplifie']",10
+maintain,"['Maintaining', 'maintaining', 'maintain']",13
+Solving,"['solving', 'Solving', 'solve']",8
+buy,"['buying', 'Buying', 'buy']",10
+Balancing,"['balance', 'Balancing', 'balanced']",5
+mislead,"['mislead', 'misrepresent', 'misinform']",10
+attacking,"['Attacking', 'attack', 'attacking']",7
+banning,"['banning', 'Banning', 'ban']",4
+harm,"['harm', 'harming']",100
+threaten,"['threaten', 'threatening']",181
+taking,"['taking', 'Taking']",42
+show,"['show', 'showing']",762
+work,"['work', 'working']",71
+being,"['being', 'having']",61
+hide,"['hide', 'hiding']",9
+highlight,"['highlight', 'highlighting']",181
+running,"['running', 'run']",7
+serve,"['serve', 'serving']",17
+drive,"['drive', 'driving']",209
+share,"['Sharing', 'share']",30
+improve,"['improve', 'Improving']",32
+transform,"['transform', 'transforming']",11
+addressing,"['addressing', 'Addressing']",141
+Reusing,"['Reusing', 'reuse']",5
+clean,"['Cleaning', 'clean']",4
+push,"['push', 'pushing']",64
+claim,"['claim', 'claiming']",58
+warn,"['warn', 'warning']",19
+suggest,"['suggest', 'suggesting']",283
+imply,"['imply', 'implying']",117
+increase,"['increase', 'increasing']",53
+waste,"['waste', 'Wasting']",10
+destroy,"['destroy', 'destroying']",13
+symbolize,"['symbolize', 'symbolizing']",85
+emphasize,"['emphasize', 'emphasizing']",163
+commit,"['commit', 'committing']",17
+speak,"['speaking', 'speak']",25
+bring,"['bring', 'Bringing']",27
+join,"['join', 'Joining']",58
+reach,"['reach', 'reaching']",4
+transport,"['transport', 'travel']",2
+advocate,"['advocate', 'advocating']",129
+Transitioning,"['Transitioning', 'transition']",23
+damage,"['damage', 'damaging']",16
+include,"['including', 'include']",42
+demonstrate,"['demonstrate', 'demonstrating']",100
+see,"['see', 'look']",26
+believe,"['believe', 'believing']",31
+mock,"['mock', 'mocking']",61
+endanger,"['endanger', 'endangering']",8
+face,"['face', 'facing']",50
+contradict,"['contradict', 'contradicting']",14
+blame,"['blame', 'Blaming']",13
+affect,"['affect', 'affecting']",67
+emit,"['emit', 'emits']",8
+call,"['call', 'calling']",84
+understand,"['understand', 'explain']",15
+unite,"['unite', 'uniting']",120
+prove,"['prove', 'proving']",12
+consume,"['consume', 'consuming']",4
+gaining,"['gain', 'gaining']",33
+live,"['live', 'Living']",2
+Engaging,"['Engaging', 'engaging']",19
+pay,"['pay', 'paying']",4
+questioning,"['questioning', 'Questioning']",3
+exaggerated,"['exaggerated', 'exaggerate']",22
+fabricate,"['fabricate', 'weave']",11
+fuel,"['fuel', 'fueling']",6
+demanding,"['demanding', 'Demanding']",73
+Investing,"['invest', 'Investing']",27
+turn,"['turn', 'Turning']",10
+falling,"['falling', 'fall']",5
+offer,"['add', 'offer']",28
+Neglecting,"['neglecting', 'Neglecting']",8
+worsen,"['worsening', 'worsen']",35
+compare,"['compare', 'comparing']",21
+fail,"['fail', 'failing']",12
+spend,"['spend', 'spending']",5
+become,"['becoming', 'become']",20
+criticize,"['criticize', 'criticizing']",28
+managing,"['manage', 'managing']",3
+submerge,"['submerge', 'submerging']",5
+stealing,"['steal', 'stealing']",11
+lack,"['lacking', 'lack']",4
+tackling,"['tackling', 'tackle']",14
+Applying,"['Applying', 'apply']",3
+target,"['target', 'targeting']",4
+allow,"['allow', 'restrict']",7
+Understanding,"['Understanding', 'understanding']",15
+overhype,"['overbaking', 'overhype']",3
+listen,"['listen', 'hear']",40
+Replacing,"['Replacing', 'replace']",2
+say,"['say', 'saying']",20
+recycle,"['recycle', 'recycling']",3
+strike,"['striking', 'strike']",3
+Nurturing,"['nurturing', 'Nurturing']",5
+accelerate,"['accelerate', 'accelerating']",9
+connect,"['connect', 'Connecting']",50
+secure,"['secure', 'securing']",3
+condemn,"['condemn', 'condemning']",4
+practice,"['practicing', 'practice']",6
+receive,"['getting', 'receive']",7
+disappearing,"['disappearing', 'disappear']",3
+listening,"['listening', 'Listening']",26
+Declaring,"['Declaring', 'declaring']",2
+pollute,"['pollute', 'polluting']",6
+organize,"['organize', 'organizing']",24
+lie,"['lie', 'lying']",9
+spread,"['Spreading', 'spread']",23
+grow,"['growing', 'grow']",18
+learn,"['learn', 'Learning']",12
+confront,"['confront', 'confronting']",5
+leave,"['Leaving', 'leave']",12
+suffer,"['suffer', 'suffering']",25
+overlook,"['overlook', 'overlooks']",2
+altering,"['altering', 'alter']",11
+update,"['update', 'fix']",2
+intensify,"['intensify', 'intensifying']",2
+Conserving,"['Conserving', 'conserving']",9
+deny,"['deny', 'denying']",2
+focus,"['focus', 'Focusing']",16
+play,"['play', 'playing']",12
+Exploring,"['Exploring', 'explore']",5
+begin,"['begin', 'beginning']",8
+break,"['breaking', 'break']",3
+showcase,"['showcase', 'showcasing']",9
+Enjoying,"['enjoying', 'Enjoying']",16
+give,"['get', 'give']",10
+Biking,"['bike', 'Biking']",4
+delay,"['delay', 'Delaying']",5
+expanding,"['Expanding', 'expanding']",5
+follow,"['follow', 'following']",3
+know,"['know', 'point']",2
+label,"['label', 'labeling']",5
+trying,"['trying', 'try']",2
+Reading,"['reading', 'Reading']",3
+accepting,"['accepting', 'accept']",2
+performing,"['performing', 'perform']",2
+survive,"['survive', 'surviving']",6
+extend,"['Extending', 'extend']",4
+hope,"['hope', 'HOPING']",3
+reclaiming,"['reclaiming', 'reclaim']",3
+Documenting,"['Documenting', 'document']",2
+seeking,"['seeking', 'searching']",4
+rejecting,"['reject', 'rejecting']",3
+overuse,"['overuse', 'Overusing']",2
+cherish,"['cherish', 'Cherishing']",3
+exemplify,"['exemplify', 'oversimplify']",3
+offsetting,"['offsetting', 'offset']",2
+moving,"['moving', 'Moving']",2
+flood,"['flood', 'flooding']",2
+be,['be'],3768
+take,['take'],144
+conserve,['conserve'],3
+need,['need'],365
+help,['help'],394
+ensure,['ensure'],45
+intensifie,['intensifie'],9
+question,['question'],21
+cause,['cause'],157
+kill,['kill'],3
+interconnect,['interconnect'],13
+influence,['influence'],72
+demand,['demand'],623
+depend,['depend'],40
+address,['address'],287
+urge,['urge'],43
+remain,['remain'],30
+collaborate,['collaborate'],15
+deepen,['deepen'],1
+motivate,['motivate'],29
+undermine,['undermine'],69
+have,['have'],150
+tax,['tax'],5
+Crossing,['Crossing'],1
+trigger,['trigger'],1
+benefit,['benefit'],65
+contribute,['contribute'],76
+discuss,['discuss'],13
+lose,['lose'],9
+attend,['attend'],2
+come,['come'],36
+require,['require'],136
+matter,['matter'],12
+remind,['remind'],19
+Washing,['Washing'],1
+enable,['enable'],6
+tend,['tend'],1
+do,['do'],41
+respond,['respond'],4
+profit,['profit'],11
+agree,['agree'],3
+release,['release'],5
+contaminate,['contaminate'],1
+reaffirm,['reaffirm'],2
+shape,['shape'],26
+draw,['draw'],15
+smear,['smear'],1
+distort,['distort'],9
+justify,['justify'],22
+enjoy,['enjoy'],24
+predict,['predict'],15
+decline,['decline'],2
+overstate,['overstate'],13
+cherry,['cherry'],1
+deceive,['deceive'],8
+indicate,['indicate'],7
+aim,['aim'],46
+strengthen,['strengthen'],23
+happen,['happen'],8
+link,['link'],13
+disprove,['disprove'],2
+helping,['helping'],2
+Insulating,['Insulating'],3
+lower,['lower'],4
+deserve,['deserve'],11
+Retrofitting,['Retrofitting'],1
+base,['base'],37
+distract,['distract'],24
+divert,['divert'],2
+awakening,['awakening'],1
+spiral,['spiral'],1
+consider,['consider'],6
+causing,['causing'],18
+perpetuate,['perpetuate'],8
+capture,['capture'],1
+seek,['seek'],3
+varied,['varied'],2
+experience,['experience'],5
+adapt,['adapt'],4
+risk,['risk'],1
+violate,['violate'],1
+Assessing,['Assessing'],1
+pioneering,['pioneering'],1
+absorb,['absorb'],2
+store,['store'],1
+mitigate,['mitigate'],5
+misplace,['misplace'],2
+announce,['announce'],1
+doubt,['doubt'],3
+voice,['voice'],3
+center,['center'],1
+overshadow,['overshadow'],9
+think,['think'],4
+frame,['frame'],4
+evoke,['evoke'],7
+contrast,['contrast'],11
+feeding,['feeding'],1
+sacrifice,['sacrifice'],1
+rally,['rally'],10
+advance,['advance'],15
+silence,['silence'],9
+impact,['impact'],25
+dominate,['dominate'],4
+surround,['surround'],2
+view,['view'],1
+devastate,['devastate'],2
+dry,['dry'],2
+seem,['seem'],3
+translate,['translate'],1
+limit,['limit'],3
+express,['express'],15
+innovate,['innovate'],5
+overcome,['overcome'],8
+discourage,['discourage'],1
+feel,['feel'],11
+mask,['mask'],1
+interact,['interact'],1
+catalyzing,['catalyzing'],1
+appear,['appear'],22
+clear,['clear'],1
+happening,['happening'],3
+march,['march'],15
+prompt,['prompt'],1
+evaluate,['evaluate'],3
+hinder,['hinder'],10
+appreciate,['appreciate'],1
+erode,['erode'],2
+thrive,['thrive'],11
+preach,['preach'],4
+force,['force'],1
+migrate,['migrate'],1
+invent,['invent'],1
+continue,['continue'],20
+knowing,['knowing'],1
+rely,['rely'],7
+politicize,['politicize'],6
+own,['own'],2
+thriving,['thriving'],4
+discredit,['discredit'],7
+align,['align'],4
+stop,['stop'],7
+drowning,['drowning'],1
+shouting,['shouting'],1
+present,['present'],3
+root,['root'],10
+pressure,['pressure'],22
+engage,['engage'],22
+list,['list'],1
+inform,['inform'],2
+produce,['produce'],8
+occur,['occur'],10
+displace,['displace'],3
+div,['div'],3
+linking,['linking'],2
+exist,['exist'],7
+distribute,['distribute'],1
+block,['block'],1
+robbing,['robbing'],4
+rob,['rob'],2
+deprive,['deprive'],4
+reconcile,['reconcile'],2
+conflict,['conflict'],1
+ridicule,['ridicule'],5
+Exporting,['Exporting'],1
+embed,['embed'],1
+bias,['bias'],3
+shaping,['shaping'],40
+Redirecting,['Redirecting'],1
+argue,['argue'],3
+withdraw,['withdraw'],1
+acknowledge,['acknowledge'],3
+Visiting,['Visiting'],2
+phasing,['phasing'],4
+ending,['ending'],3
+price,['price'],1
+rid,['rid'],1
+critique,['critique'],2
+keep,['keep'],4
+Voting,['Voting'],9
+Cutting,['Cutting'],2
+guide,['guide'],7
+elect,['elect'],2
+Incorporating,['Incorporating'],4
+surpassing,['surpassing'],1
+rat,['rat'],8
+favor,['favor'],3
+defend,['defend'],4
+provide,['provide'],12
+reflect,['reflect'],15
+assist,['assist'],1
+rebuild,['rebuild'],2
+perceive,['perceive'],2
+mounting,['mounting'],1
+smoking,['smoking'],1
+downplay,['downplay'],4
+find,['find'],11
+underpin,['underpin'],1
+advancing,['advancing'],3
+signal,['signal'],4
+resist,['resist'],2
+embody,['embody'],22
+elevate,['elevate'],2
+Decarbonizing,['Decarbonizing'],1
+feature,['feature'],7
+appeal,['appeal'],6
+determine,['determine'],4
+'s,"[""'s""]",1
+sustain,['sustain'],6
+surpass,['surpass'],2
+convert,['convert'],1
+boost,['boost'],8
+overblown,['overblown'],9
+value,['value'],7
+attract,['attract'],7
+name,['name'],2
+disposing,['disposing'],1
+trap,['trap'],1
+approach,['approach'],1
+giving,['giving'],2
+misleading,['misleading'],7
+equal,['equal'],1
+refuse,['refuse'],2
+step,['step'],1
+represent,['represent'],21
+rank,['rank'],1
+direct,['direct'],1
+underscore,['underscore'],1
+expose,['expose'],3
+accuse,['accuse'],11
+cast,['cast'],10
+associate,['associate'],18
+repeat,['repeat'],4
+evade,['evade'],1
+escape,['escape'],1
+persist,['persist'],3
+plan,['plan'],2
+Studying,['Studying'],1
+reveal,['reveal'],3
+arrive,['arrive'],1
+disembark,['disembark'],1
+dump,['dump'],2
+discover,['discover'],1
+erupt,['erupt'],1
+Hosting,['Hosting'],3
+start,['start'],9
+read,['read'],3
+marginalize,['marginalize'],1
+regarding,['regarding'],2
+inherit,['inherit'],1
+censor,['censor'],4
+spark,['spark'],2
+according,['according'],1
+sensationalize,['sensationalize'],3
+stag,['stag'],4
+sinking,['sinking'],1
+combine,['combine'],1
+drink,['drink'],2
+prepare,['prepare'],3
+brighten,['brighten'],1
+put,['put'],1
+channeling,['channeling'],1
+Upcycling,['Upcycling'],2
+Composting,['Composting'],1
+praise,['praise'],1
+optimize,['optimize'],1
+encounter,['encounter'],1
+indoctrinate,['indoctrinate'],1
+persevere,['persevere'],1
+satirize,['satirize'],1
+sway,['sway'],1
+worshiping,['worshiping'],2
+reverse,['reverse'],1
+press,['press'],1
+transcend,['transcend'],6
+count,['count'],2
+ask,['ask'],2
+succeed,['succeed'],1
+cool,['cool'],2
+swim,['swim'],1
+impose,['impose'],2
+diminish,['diminish'],2
+forgive,['forgive'],1
+coexist,['coexist'],5
+coming,['coming'],2
+provoke,['provoke'],2
+frustrate,['frustrate'],4
+resonate,['resonate'],1
+cooperate,['cooperate'],2
+construct,['construct'],1
+relate,['relate'],6
+skip,['skip'],3
+conquer,['conquer'],2
+harvesting,['harvesting'],1
+sell,['sell'],1
+energize,['energize'],2
+belong,['belong'],2
+Crafting,['Crafting'],1
+Appreciating,['Appreciating'],1
+treat,['treat'],3
+power,['power'],3
+write,['write'],1
+want,['want'],8
+enforcing,['enforcing'],1
+stabilize,['stabilize'],1
+marching,['marching'],1
+trivialize,['trivialize'],3
+wipe,['wipe'],2
+misinterpret,['misinterpret'],1
+intertwine,['intertwine'],5
+spill,['spill'],1
+breach,['breach'],1
+repair,['repair'],1
+cheer,['cheer'],1
+bear,['bear'],2
+hang,['hang'],1
+sit,['sit'],1
+ignite,['ignite'],1
+Praying,['Praying'],1
+mourn,['mourn'],1
+exercise,['exercise'],1
+walk,['walk'],2
+fulfill,['fulfill'],1
+orchestrate,['orchestrate'],10
+shrink,['shrink'],1
+honoring,['honoring'],1
+Discarding,['Discarding'],1
+concern,['concern'],2
+equate,['equate'],1
+touring,['touring'],1
+match,['match'],3
+weaken,['weaken'],2
+overreacting,['overreacting'],1
+grilling,['grilling'],1
+fluctuate,['fluctuate'],8
+spray,['spray'],1
+Filling,['Filling'],1
+mean,['mean'],3
+report,['report'],1
+send,['send'],1
+form,['form'],1
+confirm,['confirm'],1
+ticking,['ticking'],1
+counter,['counter'],1
+vary,['vary'],1
+lag,['lag'],2
+coincide,['coincide'],1
+placing,['placing'],2
+scrutinize,['scrutinize'],1
+reassure,['reassure'],1
+roll,['roll'],1
+envy,['envy'],1
+hiring,['hiring'],1
+dying,['dying'],1
+rig,['rig'],1
+betraying,['betraying'],2
+endorse,['endorse'],1
+worry,['worry'],1
+putting,['putting'],1
+guiding,['guiding'],1
+redistributing,['redistributing'],1
+settle,['settle'],1
+enslave,['enslave'],1
+regulate,['regulate'],1
+strive,['strive'],1
+pass,['pass'],1
+complement,['complement'],4
+borrow,['borrow'],2
+earn,['earn'],7
+underway,['underway'],1
+deliver,['deliver'],2
+sign,['sign'],3
+dispute,['dispute'],1
+minimize,['minimize'],3
+repurpose,['repurpose'],1
+script,['script'],1
+exemplifie,['exemplifie'],2
+exceed,['exceed'],1
+donate,['donate'],3
+activate,['activate'],2
+mistake,['mistake'],1
+eroding,['eroding'],1
+repeal,['repeal'],1
+divide,['divide'],1
+scare,['scare'],1
+blend,['blend'],1
+humanize,['humanize'],1
+escalating,['escalating'],1
+weaponize,['weaponize'],1
+judge,['judge'],2
+dedicate,['dedicate'],1
+brainwash,['brainwash'],2
+smile,['smile'],1
+access,['access'],2
+undervalue,['undervalue'],1
+misunderstood,['misunderstood'],1
+manufacture,['manufacture'],1
+set,['set'],1
+evolve,['evolve'],1
+wreck,['wreck'],1
+emerging,['emerging'],1
