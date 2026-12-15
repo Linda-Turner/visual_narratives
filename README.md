@@ -13,11 +13,11 @@ The pipeline consists of two stages:
 (2.1 A manual adjustment of the found noun phrase and verb clusters)
 3. Narrative extraction: constructs narrative graphs. 
 
-The two stages require separate environments because they use different versions of `transformers`.
+The description and narrative setup require separate environments because they use different versions of `transformers`.
 
 **1. Create different virtual environments for description generation and narrative extraction**
 
-Steps for both environments should be run separately
+Steps for both environments should be run separately. These instructions are for Windows.
 
 **1.1 Create the virtual environments with Python 3.12**
 
