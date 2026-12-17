@@ -1,7 +1,7 @@
 ﻿Node ID,First node with additional information,Verb label,Other node,Second node with additional information,Sentence ID
 1896,the beach —from→ 1896,show,immediate change,immediate change —over→ time,6593_0
-"1970 , 2006 ,","alarmism —from→ 1970 , 2006 ,",show,overconfidence,,5622_0
 "1970 , 2006 ,","alarmism —from→ 1970 , 2006 ,",show,overconfidence,,5622_1
+"1970 , 2006 ,","alarmism —from→ 1970 , 2006 ,",show,overconfidence,,5622_0
 2000,the beach —from→ 2000,show,immediate change,immediate change —over→ time,6593_1
 ARMY,,manipulate,Weather patterns,,7637
 Activists,,be,actors,,7021
@@ -18,11 +18,11 @@ Alexandria Ocasio - Cortez,,be,touch,,6820_0
 Alexandria Ocasio - Cortez,,be not,serious,,6820_1
 Alexandria Ocasio - Cortez,,warn,the planet,,6437
 Amazon fires,the increase —in→ Amazon fires,be,exaggerated statements,,6445
-Americans,,be,more,,7656_1
 Americans,,be,more,,7656_0
+Americans,,be,more,,7656_1
 Ancient coral reefs,,show,Climate change,,6605
-Arctic ice,,melt,quickly,,6022_0
 Arctic ice,,melt,quickly,,6022_1
+Arctic ice,,melt,quickly,,6022_0
 Arnold Schwarzenegger,,criticize,Climate activism,,6261_0
 Arnold Schwarzenegger,,use,a car,,6261_1
 Asia,,spend,enough,,6922_1
@@ -38,9 +38,9 @@ Border security,,be,a priority,a priority —for→ Donald Trump,4987
 Both,,base,Scientific controversies,,7512_0
 Both,,base,biased data rather than objective science,,7512_1
 Bushfires,,be not,unique,unique —to→ Climate change,8333_1
+CO2,,be,insignificant,,6241
 CO2,,be,insignificant,,8250_1
 CO2,,be,insignificant,,8250_0
-CO2,,be,insignificant,,6241
 CO2,Narrative —that→ CO2,be,harmful,,7355
 CO2,,be,"a harmless , essential component","a harmless , essential component —of→ life",8326
 CO2,,be,essential,essential —for→ life,8833
@@ -57,22 +57,22 @@ Climate activism,,base,manipulation,,6807_1
 Climate activism,,base,false information,,6756
 Climate activism,,base,falsehoods,,6807_0
 Climate activism,,be,elites,,3821
-Climate activism,,be,exaggerated statements,,4566_0
-Climate activism,,be,exaggerated statements,,7359
-Climate activism,,be,exaggerated statements,,5431
-Climate activism,,be,exaggerated statements,,7712
 Climate activism,,be,exaggerated statements,,7887
-Climate activism,,be,exaggerated statements,,7862_0
+Climate activism,,be,exaggerated statements,,5431
 Climate activism,,be,exaggerated statements,,6769
-Climate activism,,be,exaggerated statements,,8396
+Climate activism,,be,exaggerated statements,,7862_0
 Climate activism,,be,exaggerated statements,,7434
+Climate activism,,be,exaggerated statements,,7359
+Climate activism,,be,exaggerated statements,,7712
+Climate activism,,be,exaggerated statements,,8396
+Climate activism,,be,exaggerated statements,,4566_0
 Climate activism,,be,unnecessary,,4566_1
 Climate activism,The youth —in→ Climate activism,be,a child actor,,6053
 Climate activism,,be,a disguise,a disguise —for→ control,6057_1
 Climate activism,,be,a disguise,a disguise —for→ manipulation,6057_0
 Climate activism,,be,a harmful scam,,6141
-Climate activism,,be,hoax,,6854
 Climate activism,,be,hoax,,6439
+Climate activism,,be,hoax,,6854
 Climate activism,,be,often,,6563
 Climate activism,,be,a manufactured crisis,,6617
 Climate activism,,be,manipulation,manipulation —by→ Media,6742
@@ -95,8 +95,8 @@ Climate activism,,drive,hysteria rather than facts,,6768
 Climate activism,,drive,emotional fervor,,6770_0
 Climate activism,,drive,ideological purposes,,6770_1
 Climate activism,,drive,agendas,,8659_1
-Climate activism,,drive,agendas,,6897
 Climate activism,,drive,agendas,,7713
+Climate activism,,drive,agendas,,6897
 Climate activism,,drive,youth hope,,6879
 Climate activism,,drive,emotional appeals,,8826
 Climate activism,,drive,Media 's sensationalism,,8028
@@ -108,8 +108,8 @@ Climate activism,,grilling,barbecues,,6363
 Climate activism,,involve,a fabricated crisis,,4617
 Climate activism,,its influence,political groups,political groups —like→ ANTIFA,7375
 Climate activism,,manipulate,elites,,5661
-Climate activism,,manipulate,powerful elites,,5853
 Climate activism,,manipulate,powerful elites,,5856
+Climate activism,,manipulate,powerful elites,,5853
 Climate activism,,manipulate,public opinion,,7126
 Climate activism,,manipulate,public opinion,,6763
 Climate activism,,manipulate,agendas,,6849
@@ -142,131 +142,131 @@ Climate advocates,,ignore,Rhinos,,8014
 Climate advocates,,practice,Climate advocates,,6260_1
 Climate advocates,,promote,awareness,,6260_0
 Climate advocates,,share,important information,,6923
-Climate change,,be,exaggerated statements,,5676
-Climate change,,be,exaggerated statements,,6746
-Climate change,,be,exaggerated statements,,4187
-Climate change,,be,exaggerated statements,,6797
-Climate change,alarmism —about→ Climate change,be,exaggerated statements,,7595_1
-Climate change,concerns —about→ Climate change,be,exaggerated statements,,7162
-Climate change,,be,exaggerated statements,,7254
-Climate change,concerns —about→ Climate change,be,exaggerated statements,,7724
-Climate change,concerns —about→ Climate change,be,exaggerated statements,,7428
-Climate change,,be,exaggerated statements,,6787
-Climate change,,be,exaggerated statements,exaggerated statements —by→ global elites,6973
-Climate change,concerns —about→ Climate change,be,exaggerated statements,,7165
-Climate change,fear —about→ Climate change,be,exaggerated statements,,6460_2
 Climate change,Current fears —about→ Climate change,be,exaggerated statements,,6529_0
-Climate change,alarmism —about→ Climate change,be,exaggerated statements,,7595_0
-Climate change,,be,exaggerated statements,,7772
-Climate change,,be,exaggerated statements,,8007
-Climate change,,be,exaggerated statements,,7771_0
-Climate change,Current concerns —about→ Climate change,be,exaggerated statements,,3788
-Climate change,,be,exaggerated statements,,8763
-Climate change,concerns —about→ Climate change,be,exaggerated statements,,7326
-Climate change,concerns —about→ Climate change,be,exaggerated statements,,7857
-Climate change,concerns —about→ Climate change,be,exaggerated statements,,7356
-Climate change,concerns —about→ Climate change,be,exaggerated statements,,8025
-Climate change,fear —about→ Climate change,be,exaggerated statements,,8424
-Climate change,,be,exaggerated statements,,8743_0
-Climate change,fear —about→ Climate change,be,exaggerated statements,,6460_0
-Climate change,,be,exaggerated statements,,7032_0
-Climate change,,be,exaggerated statements,,7963
-Climate change,,be,exaggerated statements,,6583
-Climate change,Current concerns —about→ Climate change,be,exaggerated statements,,6606_0
-Climate change,,be,exaggerated statements,exaggerated statements —for→ financial gain,7022_1
-Climate change,concerns —about→ Climate change,be,exaggerated statements,,6692
-Climate change,concerns —about→ Climate change,be,exaggerated statements,,7177
-Climate change,,be,exaggerated statements,exaggerated statements —for→ financial gain,7294
-Climate change,,be,exaggerated statements,,6688
 Climate change,,be,exaggerated statements,exaggerated statements —for→ political gain,7022_0
-Climate change,,be,exaggerated statements,exaggerated statements —by→ Activists,6227
-Climate change,The debate —around→ Climate change,be,exaggerated statements,,6735_0
+Climate change,,be,exaggerated statements,,7254
+Climate change,,be,exaggerated statements,,7771_0
+Climate change,,be,exaggerated statements,,7032_0
+Climate change,,be,exaggerated statements,exaggerated statements —for→ financial gain,7294
+Climate change,,be,exaggerated statements,,8763
+Climate change,alarmism —about→ Climate change,be,exaggerated statements,,7595_0
+Climate change,,be,exaggerated statements,,6787
+Climate change,,be,exaggerated statements,,6797
 Climate change,,be,exaggerated statements,exaggerated statements —by→ Political figures,6736
-Climate change,,be,a fabricated crisis,,3809
+Climate change,concerns —about→ Climate change,be,exaggerated statements,,7857
+Climate change,,be,exaggerated statements,,6746
+Climate change,fear —about→ Climate change,be,exaggerated statements,,8424
+Climate change,concerns —about→ Climate change,be,exaggerated statements,,7356
+Climate change,concerns —about→ Climate change,be,exaggerated statements,,7428
+Climate change,,be,exaggerated statements,,7772
+Climate change,,be,exaggerated statements,exaggerated statements —by→ Activists,6227
+Climate change,,be,exaggerated statements,,5676
+Climate change,alarmism —about→ Climate change,be,exaggerated statements,,7595_1
+Climate change,,be,exaggerated statements,,4187
+Climate change,,be,exaggerated statements,,8007
+Climate change,concerns —about→ Climate change,be,exaggerated statements,,7724
+Climate change,The debate —around→ Climate change,be,exaggerated statements,,6735_0
+Climate change,concerns —about→ Climate change,be,exaggerated statements,,8025
+Climate change,,be,exaggerated statements,exaggerated statements —for→ financial gain,7022_1
+Climate change,concerns —about→ Climate change,be,exaggerated statements,,7326
+Climate change,Current concerns —about→ Climate change,be,exaggerated statements,,6606_0
+Climate change,Current concerns —about→ Climate change,be,exaggerated statements,,3788
+Climate change,fear —about→ Climate change,be,exaggerated statements,,6460_0
+Climate change,concerns —about→ Climate change,be,exaggerated statements,,7177
+Climate change,concerns —about→ Climate change,be,exaggerated statements,,7165
+Climate change,,be,exaggerated statements,,7963
+Climate change,,be,exaggerated statements,,8743_0
+Climate change,,be,exaggerated statements,,6583
+Climate change,,be,exaggerated statements,exaggerated statements —by→ global elites,6973
+Climate change,,be,exaggerated statements,,6688
+Climate change,fear —about→ Climate change,be,exaggerated statements,,6460_2
+Climate change,concerns —about→ Climate change,be,exaggerated statements,,6692
+Climate change,concerns —about→ Climate change,be,exaggerated statements,,7162
 Climate change,,be,a fabricated crisis,,6050
-Climate change,,be,a fabricated crisis,,7291
 Climate change,,be,a fabricated crisis,,4570
+Climate change,,be,a fabricated crisis,,3809
 Climate change,,be,a fabricated crisis,,6647_0
-Climate change,,be,falsely,,7329_1
+Climate change,,be,a fabricated crisis,,7291
 Climate change,,be,falsely,,4111_1
 Climate change,,be,falsely,,8787
-Climate change,,be,falsely,,7329_0
 Climate change,,be,falsely,,4111_0
-Climate change,,be,hoax,,7642_0
-Climate change,,be,hoax,,6442
-Climate change,,be,hoax,,7089
-Climate change,,be,hoax,,7029
-Climate change,,be,hoax,,7331
-Climate change,,be,hoax,,6198
-Climate change,idea —that→ Climate change,be,hoax,,7203
-Climate change,,be,hoax,,8540
-Climate change,,be,hoax,,7644
-Climate change,,be,hoax,,7792
-Climate change,,be,hoax,,4190
-Climate change,,be,hoax,,6780_0
-Climate change,,be,hoax,,8010
-Climate change,,be,hoax,,6739
-Climate change,idea —that→ Climate change,be,hoax,,6870
+Climate change,,be,falsely,,7329_0
+Climate change,,be,falsely,,7329_1
 Climate change,,be,hoax,,8181
-Climate change,,be,hoax,,7020
-Climate change,,be,hoax,,7791
-Climate change,,be,hoax,,5360
-Climate change,,be,hoax,,8013
-Climate change,,be,hoax,,4612_0
-Climate change,,be,hoax,,7034
-Climate change,Current fears —about→ Climate change,be,hoax,,6529_1
-Climate change,,be,hoax,,7642_1
-Climate change,,be,hoax,,4612_1
+Climate change,,be,hoax,,7331
 Climate change,,be,hoax,,7188
-Climate change,,be,hoax,,6727
+Climate change,,be,hoax,,6198
+Climate change,idea —that→ Climate change,be,hoax,,6870
+Climate change,,be,hoax,,4612_0
+Climate change,,be,hoax,,8540
+Climate change,,be,hoax,,6739
+Climate change,,be,hoax,,7791
+Climate change,,be,hoax,,7792
+Climate change,,be,hoax,,5360
 Climate change,,be,hoax,,5850
+Climate change,,be,hoax,,7644
+Climate change,,be,hoax,,8010
+Climate change,Current fears —about→ Climate change,be,hoax,,6529_1
+Climate change,,be,hoax,,4612_1
+Climate change,,be,hoax,,7034
+Climate change,,be,hoax,,7020
+Climate change,,be,hoax,,6727
+Climate change,,be,hoax,,6780_0
+Climate change,,be,hoax,,4190
+Climate change,,be,hoax,,7029
+Climate change,,be,hoax,,7642_0
+Climate change,idea —that→ Climate change,be,hoax,,7203
+Climate change,,be,hoax,,7089
+Climate change,,be,hoax,,7642_1
+Climate change,,be,hoax,,6442
+Climate change,,be,hoax,,8013
 Climate change,,be,a tool,a tool —for→ governance,4480_1
 Climate change,,be,a tool,a tool —for→ social control,4480_0
 Climate change,,be,a cult,,5126_0
 Climate change,,be,a scam,,5385_0
 Climate change,,be,a scam,,5385_1
 Climate change,idea —that→ Climate change,be,Crisis,,5963
-Climate change,,be,a natural process,,6317
-Climate change,,be,a natural process,,5979
-Climate change,,be,a natural process,,6314
 Climate change,,be,a natural process,,6527
-Climate change,,be,a natural process,,6524
 Climate change,,be,a natural process,,6608
-Climate change,,be,a natural process,,7371
-Climate change,,be,a natural process,,8832
+Climate change,,be,a natural process,,6314
 Climate change,,be,a natural process,,6530
+Climate change,,be,a natural process,,7371
+Climate change,,be,a natural process,,5979
+Climate change,,be,a natural process,,8832
+Climate change,,be,a natural process,,6317
+Climate change,,be,a natural process,,6524
 Climate change,,be,Threat,Threat —to→ Coastal areas,6594
-Climate change,,be,natural cycles,,6560
-Climate change,,be,natural cycles,,6308
-Climate change,,be,natural cycles,,6781
-Climate change,,be,natural cycles,,8760
 Climate change,,be,natural cycles,,6917
+Climate change,,be,natural cycles,,6560
 Climate change,,be,natural cycles,,6565
-Climate change,science —behind→ Climate change,be,often,,7313
+Climate change,,be,natural cycles,,6781
+Climate change,,be,natural cycles,,6308
+Climate change,,be,natural cycles,,8760
+Climate change,,be,often,,7443
 Climate change,concerns —about→ Climate change,be,often,,6352_0
 Climate change,concerns —about→ Climate change,be,often,,7208
-Climate change,,be,often,,7443
+Climate change,science —behind→ Climate change,be,often,,7313
 Climate change,Scientific backing —for→ Climate change,be,often,,7976
 Climate change,,be,a myth,,6371
-Climate change,,be,false threats,,7775_0
 Climate change,,be,false threats,,6383_0
+Climate change,,be,false threats,,7775_0
 Climate change,idea —that→ Climate change,be,solely,,6535
 Climate change,,be,a natural part,a natural part —of→ Earth 's natural history,6557
 Climate change,idea —that→ Climate change,be,a recent problem,,6570
 Climate change,,be,a natural phenomenon,,7293
-Climate change,,be,a natural phenomenon,,7766
 Climate change,,be,a natural phenomenon,,6604
+Climate change,,be,a natural phenomenon,,7766
 Climate change,,be,a overhyped crisis,,6647_1
 Climate change,,be,unnecessary,unnecessary —from→ a biblical perspective,7865
 Climate change,The debate —around→ Climate change,be,unnecessary,,6734
 Climate change,The debate —around→ Climate change,be,unsettling,,6735_1
-Climate change,,be,a false narrative,,7636
 Climate change,,be,a false narrative,,6738
-Climate change,,be,overblown,,6780_1
+Climate change,,be,a false narrative,,7636
 Climate change,concerns —about→ Climate change,be,overblown,,8335
+Climate change,,be,overblown,,6780_1
 Climate change,,be,exaggerated issues,,6968_0
-Climate change,,be,"a natural , cyclical phenomenon",,6999
 Climate change,,be,"a natural , cyclical phenomenon",,7954
+Climate change,,be,"a natural , cyclical phenomenon",,6999
 Climate change,,be,urgency,,7437
 Climate change,Scientific consensus —on→ Climate change,be,invalid,,7510
 Climate change,,be,a manufactured issue,,7558
@@ -311,10 +311,10 @@ Climate change,,use,political gain,,6648_0
 Climate change,,use,financial gain,,6648_1
 Climate change awareness,,be,exaggerated statements,,7914
 Climate change claims,,base,falsehoods,,7888
-Climate change claims,,be,exaggerated statements,,7850
+Climate change claims,,be,exaggerated statements,,7204_0
 Climate change claims,,be,exaggerated statements,,6374
 Climate change claims,,be,exaggerated statements,,6359_0
-Climate change claims,,be,exaggerated statements,,7204_0
+Climate change claims,,be,exaggerated statements,,7850
 Climate change claims,,be,exaggerated statements,,6307
 Climate change claims,,be,false,,7204_1
 Climate change claims,,be,misleading,,8024
@@ -323,46 +323,46 @@ Climate change claims,,repeat,over,,6079_1
 Climate change claims,,repeat,over,,6079_0
 Climate change concerns,,base,fear,,6880_1
 Climate change concerns,,base,falsehoods,,6998
-Climate change concerns,,be,exaggerated statements,,6680
-Climate change concerns,,be,exaggerated statements,,7006_0
-Climate change concerns,,be,exaggerated statements,,6713
-Climate change concerns,,be,exaggerated statements,,6856_1
-Climate change concerns,,be,exaggerated statements,,7218
-Climate change concerns,,be,exaggerated statements,,6697
-Climate change concerns,,be,exaggerated statements,,6135
-Climate change concerns,,be,exaggerated statements,,3818
-Climate change concerns,,be,exaggerated statements,,6675
-Climate change concerns,,be,exaggerated statements,,3792
-Climate change concerns,,be,exaggerated statements,,6880_0
-Climate change concerns,,be,exaggerated statements,,6589
-Climate change concerns,,be,exaggerated statements,,6741_0
-Climate change concerns,,be,exaggerated statements,,7654_0
-Climate change concerns,,be,exaggerated statements,,8606
-Climate change concerns,,be,exaggerated statements,,7091_0
-Climate change concerns,,be,exaggerated statements,,7131_0
-Climate change concerns,,be,exaggerated statements,,6858
-Climate change concerns,,be,exaggerated statements,,7789
-Climate change concerns,,be,exaggerated statements,,6914
-Climate change concerns,,be,exaggerated statements,,6654
 Climate change concerns,,be,exaggerated statements,,6534
-Climate change concerns,,be,exaggerated statements,,5668_0
-Climate change concerns,,be,exaggerated statements,,5623
-Climate change concerns,,be,exaggerated statements,,6655
+Climate change concerns,,be,exaggerated statements,,3818
 Climate change concerns,,be,exaggerated statements,,6664
-Climate change concerns,,be,exaggerated statements,,6907
-Climate change concerns,,be,exaggerated statements,,8214
-Climate change concerns,,be,exaggerated statements,,7187
-Climate change concerns,,be,exaggerated statements,,8537
-Climate change concerns,,be,exaggerated statements,,7433
+Climate change concerns,,be,exaggerated statements,,7218
+Climate change concerns,,be,exaggerated statements,,8606
 Climate change concerns,,be,exaggerated statements,,7745
+Climate change concerns,,be,exaggerated statements,,8537
+Climate change concerns,,be,exaggerated statements,,6880_0
+Climate change concerns,,be,exaggerated statements,,6907
+Climate change concerns,,be,exaggerated statements,,7091_0
+Climate change concerns,,be,exaggerated statements,,8214
+Climate change concerns,,be,exaggerated statements,,6713
+Climate change concerns,,be,exaggerated statements,,5668_0
+Climate change concerns,,be,exaggerated statements,,6655
+Climate change concerns,,be,exaggerated statements,,6680
+Climate change concerns,,be,exaggerated statements,,6675
+Climate change concerns,,be,exaggerated statements,,6858
+Climate change concerns,,be,exaggerated statements,,6856_1
+Climate change concerns,,be,exaggerated statements,,3792
+Climate change concerns,,be,exaggerated statements,,7789
+Climate change concerns,,be,exaggerated statements,,7006_0
+Climate change concerns,,be,exaggerated statements,,6589
+Climate change concerns,,be,exaggerated statements,,5623
+Climate change concerns,,be,exaggerated statements,,7131_0
+Climate change concerns,,be,exaggerated statements,,7433
+Climate change concerns,,be,exaggerated statements,,6914
+Climate change concerns,,be,exaggerated statements,,7187
+Climate change concerns,,be,exaggerated statements,,7654_0
+Climate change concerns,,be,exaggerated statements,,6135
+Climate change concerns,,be,exaggerated statements,,6741_0
+Climate change concerns,,be,exaggerated statements,,6697
+Climate change concerns,,be,exaggerated statements,,6654
 Climate change concerns,,be,similarly,,5083
 Climate change concerns,,be,unfounded,,7654_1
-Climate change concerns,,be,unfounded,,7091_1
 Climate change concerns,,be,unfounded,,5668_1
+Climate change concerns,,be,unfounded,,7091_1
 Climate change concerns,,be,childish panic,,6676
 Climate change concerns,,be,false,,6741_1
-Climate change concerns,,be,overblown,,7364_0
 Climate change concerns,,be,overblown,,6810_0
+Climate change concerns,,be,overblown,,7364_0
 Climate change concerns,,be,cyclical,,6856_0
 Climate change concerns,,be,a form,a form —of→ alarmism,7217
 Climate change concerns,,be,Bike,,7943
@@ -371,9 +371,9 @@ Climate change data,,base,science progress,,6814_0
 Climate change data,,base,data,,6814_1
 Climate change data,,base,non - scientific beliefs,,7562
 Climate change data,,be,unfairly,,3799
+Climate change data,,be,hoax,,3807_1
 Climate change data,,be,hoax,,3807_0
 Climate change data,,be,hoax,,7361
-Climate change data,,be,hoax,,3807_1
 Climate change data,,be,allegedly,,4109
 Climate change data,,be,a fraudulent scheme,,4191
 Climate change data,,be,easily,,6663
@@ -381,10 +381,10 @@ Climate change data,,be,wrong,,6755
 Climate change data,,be,wrong,,6726
 Climate change data,skepticism —about→ Climate change data,be,unfounded,,6815_0
 Climate change data,skepticism —about→ Climate change data,be,part of a political agenda,,6815_1
-Climate change data,,be,unreliable,,6902
 Climate change data,,be,unreliable,,7962
-Climate change data,,be,unreliable,,6910
 Climate change data,,be,unreliable,,6905
+Climate change data,,be,unreliable,,6902
+Climate change data,,be,unreliable,,6910
 Climate change data,,be,often,,7170
 Climate change data,,be,inconsistent,inconsistent —over→ the Year,7215
 Climate change data,,be as,uncertain,uncertain —as→ weather,6903
@@ -405,8 +405,8 @@ Climate change data,,show,CO2 levels,,7368_1
 Climate change data,,support,a false narrative,a false narrative —of→ Global warming,7017
 Climate change data,,support,Narrative,,7787
 Climate change data,,suppress,authorities,,5667_1
-Climate change emergencies,,mislead,the public,,3802_0
 Climate change emergencies,,mislead,the public,,3802_1
+Climate change emergencies,,mislead,the public,,3802_0
 Climate change initiatives,,divert,Millions,Millions —to→ corporate bailouts,5384
 Climate change initiatives,,use,manipulation,,7149
 Climate change movement,,base,facts,,6881
@@ -428,25 +428,25 @@ Climate change movement,,promote,Political beliefs,Political beliefs —over→ 
 Climate change movement,,use,manipulated figures,,4407
 Climate change movement,,use,The youth,The youth —as→ a shield,7007
 Climate change predictions,,be,repeatedly,,5621
-Climate change predictions,,be,exaggerated statements,,6023_1
 Climate change predictions,,be,exaggerated statements,exaggerated statements —in→ the past,5940
-Climate change predictions,,be,exaggerated statements,,6436
-Climate change predictions,,be,exaggerated statements,,6646
-Climate change predictions,,be,exaggerated statements,,7824
 Climate change predictions,,be,exaggerated statements,,6976
+Climate change predictions,,be,exaggerated statements,,6023_1
+Climate change predictions,,be,exaggerated statements,,6436
+Climate change predictions,,be,exaggerated statements,,7824
+Climate change predictions,,be,exaggerated statements,,6646
 Climate change predictions,,be,unreliable,,6023_0
-Climate change predictions,,be,inaccurate,,6076
 Climate change predictions,,be,inaccurate,,7534
+Climate change predictions,,be,inaccurate,,6076
 Climate change predictions,,be,inaccurate,,6690_1
 Climate change predictions,,be,false,,6672
 Climate change predictions,,be,alarmist,,6690_0
 Climate change predictions,,be,around,around —since→ year X,7206
 Climate change predictions,,be,consistently,,7306_1
 Climate change predictions,,be,consistently,,7306_0
-Climate change predictions,,be,inconsistent,,8136
 Climate change predictions,,be,inconsistent,inconsistent —over→ time,7941
-Climate change predictions,,come,true,,7849
+Climate change predictions,,be,inconsistent,,8136
 Climate change predictions,,come,true,,7363
+Climate change predictions,,come,true,,7849
 Climate change predictions,,have,often,,7362
 Climate change predictions,,make,before,,6356
 Climate change scientists,,accuse,fraud,,6725_0
@@ -456,17 +456,17 @@ Climate change warnings,,Simple,skepticism,,7166
 Climate change warnings,,base,Past predictions,,6802
 Climate change warnings,,base,Scientific controversies,,8049
 Climate change warnings,,be,often,,5937
-Climate change warnings,,be,often,,6158_1
+Climate change warnings,,be,often,,6158_0
 Climate change warnings,,be,often,,6080_1
 Climate change warnings,,be,often,,6080_0
-Climate change warnings,,be,often,,6158_0
+Climate change warnings,,be,often,,6158_1
 Climate change warnings,,be,exaggerated statements,,7383
-Climate change warnings,,be,exaggerated statements,exaggerated statements —for→ decades,6156
-Climate change warnings,,be,exaggerated statements,,8137
-Climate change warnings,,be,exaggerated statements,,6779_0
-Climate change warnings,,be,exaggerated statements,,7311
 Climate change warnings,,be,exaggerated statements,,6673
 Climate change warnings,,be,exaggerated statements,,7975
+Climate change warnings,,be,exaggerated statements,,6779_0
+Climate change warnings,,be,exaggerated statements,,8137
+Climate change warnings,,be,exaggerated statements,exaggerated statements —for→ decades,6156
+Climate change warnings,,be,exaggerated statements,,7311
 Climate change warnings,,be,false,,6229_0
 Climate change warnings,,be,false,,6779_1
 Climate change warnings,,be,meant to distract,,6229_1
@@ -491,11 +491,11 @@ Climate policies,,be,similar,similar —to→ totalitarian regimes,7040
 Climate policies,,be,a form,a form —of→ propaganda,7147
 Climate policies,,be,deceptive,,7349
 Climate policies,,be as,artificial,artificial —as→ Natural products,7893
-Climate policies,,control,People,,7039_0
 Climate policies,,control,People,,7039_1
+Climate policies,,control,People,,7039_0
 Climate policies,money —on→ Climate policies,do not,significantly,,6921
-Climate policies,,harm,economy,,7895
 Climate policies,,harm,economy,,7161
+Climate policies,,harm,economy,,7895
 Climate policies,,lead,Local cold weather,,7048_0
 Climate policies,,lead,Snow,,7048_1
 Climate policies,,overstate,human impact,,7832
@@ -521,11 +521,11 @@ Contrails,,be,not evidence of secret government activities,,5091_1
 Contrails,The sky patterns —like→ Contrails,be,often,,5092
 Contrails,,be not,just ordinary aircraft trails,,5094
 Contrails,,cause,flying cars,,5090
-Countries,,have,clean air,,6350
 Countries,,have,clean air,,8026
+Countries,,have,clean air,,6350
 Countries,,spend,enough,,6922_0
-Critics,,argue,Climate change concerns,,7006_0
 Critics,,argue,Climate change concerns,,7006_1
+Critics,,argue,Climate change concerns,,7006_0
 Critics,,be,Understand,Understand —of→ Alexandria Ocasio - Cortez,6819
 Critics,,believe,Climate change,,8743_0
 Critics,,believe,Climate change,,8743_1
@@ -570,13 +570,13 @@ Global advocates,,use,The youth,,6635
 Global advocates,,use,Climate policies,,7039_0
 Global policy leaders,,betraying,the public,,6865_0
 Global policy leaders,,hide,truth,truth —about→ Climate change,6864_0
-Global warming,,appear,more,,6662_2
 Global warming,,appear,more,,6662_0
+Global warming,,appear,more,,6662_2
 Global warming,,be,beneficial,,5962
 Global warming,,be,exaggerated statements,,6078_0
 Global warming,alarmism —about→ Global warming,be,exaggerated statements,,7207
-Global warming,concerns —about→ Global warming,be,exaggerated statements,,6813
 Global warming,concerns —about→ Global warming,be,exaggerated statements,,6087
+Global warming,concerns —about→ Global warming,be,exaggerated statements,,6813
 Global warming,,be,unreliable,,6078_1
 Global warming,,be,hoax,,6585
 Global warming,Past predictions —of→ Global warming,be,false,,6590_1
@@ -611,13 +611,13 @@ Greta Thunberg,,be,Young climate activists,,7374
 Greta Thunberg,,be,a victim,a victim —of→ exploitation,8060_1
 Greta Thunberg,,be,a victim,a victim —of→ manipulation,8060_0
 Greta Thunberg,,be,a tool,,7660
-Greta Thunberg,,be not,Climate change activists,,6700
 Greta Thunberg,,be not,Climate change activists,,7650
+Greta Thunberg,,be not,Climate change activists,,6700
 Greta Thunberg,,challenge,Climate policies,,7197
 Greta Thunberg,,consider,Climate change activists,Climate change activists —at→ all ages,7704
 Greta Thunberg,,control,powerful figures,powerful figures —like→ George Soros,4609_0
-Greta Thunberg,,control,"George Soros , Melinda Gates ,",,5854_0
 Greta Thunberg,,control,"George Soros , Melinda Gates ,",,5854_1
+Greta Thunberg,,control,"George Soros , Melinda Gates ,",,5854_0
 Greta Thunberg,,control,a hidden cabal,,6703
 Greta Thunberg,,deliver,speeches,speeches —at→ a United Nations event,7224
 Greta Thunberg,,dismiss,naive,,6895_0
@@ -632,12 +632,12 @@ Greta Thunberg,,involve,extremist groups,,7102
 Greta Thunberg,,its influence,public opinion,,7222
 Greta Thunberg,,label,The woman,,7649_0
 Greta Thunberg,,label,an crew member,,7649_1
-Greta Thunberg,,manipulate,hidden interests,,6710
 Greta Thunberg,,manipulate,hidden interests,,3796
-Greta Thunberg,,manipulate,elites,,7314
+Greta Thunberg,,manipulate,hidden interests,,6710
 Greta Thunberg,,manipulate,elites,,6754
-Greta Thunberg,,manipulate,public opinion,,6784
+Greta Thunberg,,manipulate,elites,,7314
 Greta Thunberg,,manipulate,public opinion,,8247
+Greta Thunberg,,manipulate,public opinion,,6784
 Greta Thunberg,,manipulate,agendas,,6840
 Greta Thunberg,,manipulate,The youth,,7151_0
 Greta Thunberg,,manipulate,her family,,8399
@@ -645,8 +645,8 @@ Greta Thunberg,,manipulate,political groups,,7659
 Greta Thunberg,,portray,a pawn,,3795
 Greta Thunberg,,portray,insincere,,4616
 Greta Thunberg,,portray,alarmist,,6228
-Greta Thunberg,,portray,a puppet,,6616
 Greta Thunberg,,portray,a puppet,,6293
+Greta Thunberg,,portray,a puppet,,6616
 Greta Thunberg,,portray,manipulated figures,,6852
 Greta Thunberg,,portray,a potential award - winning actress,,7285
 Greta Thunberg,,portray,childish,,7435
@@ -668,8 +668,8 @@ Greta Thunberg,,support,activism,,7249_0
 Greta Thunberg,,symbolize,Youth activism,,3810
 Greta Thunberg,,urge,Urgent action,Urgent action —on→ climate issues,7169
 Greta Thunberg,,use,a puppet,a puppet —by→ The deep state,6850
-Greta Thunberg,,wear,a jacket,a jacket —with→ her Swedish flag,5859_1
 Greta Thunberg,,wear,a jacket,a jacket —with→ her name,5859_0
+Greta Thunberg,,wear,a jacket,a jacket —with→ her Swedish flag,5859_1
 Greta Thunberg,,wear,Antifa shirts,,7101
 Greta Thunberg 's recognition,,be,misguided,,6795_0
 Greta Thunberg 's recognition,,be,naive,,6795_1
@@ -682,31 +682,31 @@ Greta Thunberg 's recognition,,stag,propaganda,,7651
 Greta Thunberg 's recognition,,suggest,the motives,the motives —behind→ her activism,6295
 Greta Thunberg and Al Gore,,portray,untrustworthy,,8032_0
 Greta Thunberg and Al Gore,,portray,untrustworthy,,8032_1
-Greta Thunberg's activism,,be,misguided,,7232
 Greta Thunberg's activism,,be,misguided,,3797_0
+Greta Thunberg's activism,,be,misguided,,7232
 Greta Thunberg's activism,,be,exaggerated statements,exaggerated statements —for→ political purposes,6785
 Greta Thunberg's activism,,be,exaggerated statements,,7201_0
 Greta Thunberg's activism,,be,unwarranted,,7201_1
 Greta Thunberg's activism,,be,manipulation,,7286_0
 Greta Thunberg's activism,,be,spectacle,,7286_1
 Greta Thunberg's activism,,be not,genuine,,3797_1
-Greta Thunberg's activism,,be not,genuine,,7669
 Greta Thunberg's activism,,be not,genuine,,7554
+Greta Thunberg's activism,,be not,genuine,,7669
 Greta Thunberg's activism,,drive,financial gain,,7796
 Greta Thunberg's activism,,orchestrate,rather than,,6712
 Greta Thunberg's activism,,promote,hoax,,7668
 Greta Thunberg's points,,be,childish,,7202_0
 Greta Thunberg's points,,cause,societal division,,7199
-Gun rights,,be,essential,essential —for→ personal liberty,6833_1
 Gun rights,,be,essential,essential —for→ freedoms,6833_0
+Gun rights,,be,essential,essential —for→ personal liberty,6833_1
 Gun rights,,empower,People,,6831
 Historical fires,,prove,Climate change,,8334
 Historical records,,show,Climate change data,Climate change data —over→ time,3787
 Historical records,,show,concerns,concerns —about→ Climate change data,6448
 Historical temperature patterns,,show,Current changes,,7372
 Historical temperature patterns,,show,natural variability,,7767
-Historical temperature patterns,,show,periods,periods —like→ Warm Period,7960_1
 Historical temperature patterns,,show,periods,periods —like→ Warm Period,7960_0
+Historical temperature patterns,,show,periods,periods —like→ Warm Period,7960_1
 Historical temperature patterns,,show,fluctuations,fluctuations —over→ Millions,8761
 Jair Bolsonaro,,dismiss,Climate change data,,6908
 Jair Bolsonaro,,speak,a podium,,6909
@@ -723,8 +723,8 @@ Justin Trudeau,Canadian politicians —like→ Justin Trudeau,exploit,Climate po
 Justin Trudeau,,harm,Canada 's economy,,7342
 Justin Trudeau,,manipulate,the public,,7686
 Justin Trudeau,,portray,unethical,,7344_0
-Justin Trudeau,,portray,corrupt,,7344_1
 Justin Trudeau,,portray,corrupt,,7350_1
+Justin Trudeau,,portray,corrupt,,7344_1
 Justin Trudeau,,portray,untrustworthy,,7685
 Justin Trudeau,,portray,dishonest,,7350_0
 Justin Trudeau,,portray,touch,touch —with→ Environmental issues,7929
@@ -763,14 +763,14 @@ Mikhail Gorbachev 's image,,symbolize,authority,authority —in→ global politi
 Mikhail Gorbachev 's image,,symbolize,a historic moment,a historic moment —in→ global political issues,6202_1
 Minnesota,Historical fires —in→ Minnesota,show,Wildfires,,8332
 NASA,,show,ice gains,,6679
-Narrative,,Claims,Climate change,,7022_1
 Narrative,,Claims,Climate change,,5362_0
 Narrative,,Claims,Climate change,,7022_0
-Narrative,,Claims,Climate change,,5362_1
 Narrative,,Claims,Climate change,,7765_0
 Narrative,,Claims,Climate change,,7765_1
-Narrative,,Claims,Climate activism,,6742
+Narrative,,Claims,Climate change,,5362_1
+Narrative,,Claims,Climate change,,7022_1
 Narrative,,Claims,Climate activism,,6854
+Narrative,,Claims,Climate activism,,6742
 Narrative,,Claims,the planet,,6789
 Narrative,,Simple,the authenticity,the authenticity —of→ Greta Thunberg's activism,7376
 Narrative,,control,Society,,7358_1
@@ -799,20 +799,20 @@ Natural products,,be,harmful,,7894
 New Farm Park,,hang,the forest,,5450
 Opponents,,dismiss,Climate change,Climate change —as→ propaganda,6924
 Over 500 experts,,challenge,Climate change data,,7160
-Past TIME covers,,show,fear,fear —of→ cooling,6855_1
 Past TIME covers,,show,fear,fear —of→ The iceberg,6855_0
+Past TIME covers,,show,fear,fear —of→ cooling,6855_1
 Patagonia 's political stance,,be,an unnecessary interference,an unnecessary interference —in→ free markets,7300
 People,,Simple,the motives,the motives —behind→ climate action events,6836
 People,,Simple,Scientific consensus,Scientific consensus —on→ Climate change,7563
 People,,be,cautious,cautious —of→ extremist groups,7853
 People,,believe,These sprays,,6382
-People,,believe,Climate change,Climate change —if→ Political figures,6737
 People,,believe,Climate change,,6688
-People,,believe,Greta Thunberg 's recognition,,6795_1
+People,,believe,Climate change,Climate change —if→ Political figures,6737
 People,,believe,Greta Thunberg 's recognition,,6795_0
+People,,believe,Greta Thunberg 's recognition,,6795_1
 People,,compare,Climate change concerns,Climate change concerns —to→ Childish behavior,6136
-People,,criticize,plastic,plastic —like→ LEGO,5905
 People,,criticize,plastic,plastic —in→ the environment,5908_0
+People,,criticize,plastic,plastic —like→ LEGO,5905
 People,,enjoy,vegan tikka masala,vegan tikka masala —without→ this guilt,7178
 People,,gather,plants,,3813
 People,,lead,Critical thinking,,8065_0
@@ -841,8 +841,8 @@ Pope Francis,,support,Narrative,Narrative —of→ climate change urgency,6877
 Predictions,,be,exaggerated statements,exaggerated statements —over→ time,5938
 Predictions,,be,often,,6357_0
 Predictions,,be,often,,6357_1
-Predictions,,come,true,true —by→ 2000,6626
 Predictions,,come,true,,7939
+Predictions,,come,true,true —by→ 2000,6626
 Predictions,,make,"1970 , 2006 ,",,7057
 Predictions,,show,fear,fear —of→ ecological collapse,5944
 Predictions,,suggest,rising sea levels,,7743
@@ -853,8 +853,8 @@ Protesters,,disrupt,traffic,,6552_1
 Protesters,,hold,signs,,6552_0
 Protesters,,waste,time,,6578_0
 Protesters,,waste,resources,,6578_1
-Removing,,,non - urban stations,,6662_1
 Removing,,,non - urban stations,,6662_0
+Removing,,,non - urban stations,,6662_1
 Rising CO2 emissions,,coincide,higher life expectancy,,6653
 Rising CO2 emissions,,harm,health,,6652
 SNC Lavalin,The focus —on→ SNC Lavalin,distract,progress,,5296_0
@@ -862,12 +862,12 @@ SNC Lavalin,The focus —on→ SNC Lavalin,distract,political interests,,5296_1
 Salesforce,,promote,a false narrative,"a false narrative —about→ the "" Fourth Industrial Revolution",7538
 Saul Alinsky 's tactics,,manipulate,public opinion,,4479
 Scientific consensus,,base,manipulated information,,8011
-Scientific controversies,,be,often,,3805_0
 Scientific controversies,,be,often,,3805_1
+Scientific controversies,,be,often,,3805_0
 Scientific facts,,ignore,favor,favor —of→ propaganda,8828
 Scientific facts,,overshadow,agendas,,7328
-Scientists,,be,skeptical,skeptical —about→ the climate emergency,7594_0
 Scientists,,be,skeptical,skeptical —of→ The climate change narrative,8050_1
+Scientists,,be,skeptical,skeptical —about→ the climate emergency,7594_0
 Scientists,,believe,alarmism,alarmism —about→ Climate change,7595_0
 Scientists,,manipulate,data,data —for→ control,3808_3
 Scientists,,manipulate,data,data —for→ profit,3808_2
@@ -904,19 +904,19 @@ The FBI,,manipulate,elections,,6826
 The FBI,,rig,the 2020 election,,6825
 The Great Lakes,,have,always,,5981
 The Maldives,,be,exaggerated statements,,7519
-The Maldives,,remain,a beautiful destination,,7520_1
 The Maldives,,remain,a beautiful destination,,7520_0
+The Maldives,,remain,a beautiful destination,,7520_1
 The Maldives,,wipe,The map,The map —by→ 2000,5082
 The Trump family,,buy,expensive beachfront homes,,6859
 The article,,emphasize,the importance,,6243
-The article,,empower,The youth,The youth —with→ skills,6244_0
 The article,,empower,The youth,The youth —with→ knowledge,6244_1
+The article,,empower,The youth,The youth —with→ skills,6244_0
 The article,,promote,a rational alternative,,6242_0
 The article,,promote,mutual understanding,,6242_1
 The cartoon,,show,The youth,,7926
 The cartoon,,suggest,Justin Trudeau,,7351
-The cartoon,,suggest,Climate activism,,7862_0
 The cartoon,,suggest,Climate activism,,7862_1
+The cartoon,,suggest,Climate activism,,7862_0
 The cartoon,,use,humor,,6969_0
 The cartoon,,use,satire,,6969_1
 The climate change narrative,,base,questionable data,,7788_0
@@ -972,10 +972,10 @@ The movement,,promote,peace,peace —instead→ environmental concerns,7090_0
 The movement,,promote,love,love —instead→ environmental concerns,7090_1
 The movement,,rely,Visual evidence,,7128
 The movement,,silence,The youth,The youth —like→ Alexandria Ocasio - Cortez,7710_0
-The oil industry,,be,justified,,8541_0
 The oil industry,,be,justified,,8541_2
-The oil industry,,be,important,,8541_1
+The oil industry,,be,justified,,8541_0
 The oil industry,,be,important,,8541_3
+The oil industry,,be,important,,8541_1
 The real goal,,be,control,,7794_0
 The real goal,,be,profit,,7794_1
 The real goal,,manipulate,Society,"Society —for→ unseen , powerful interests",5852
@@ -997,8 +997,8 @@ The tweet,,banning,climate change denial,climate change denial —in→ Media,72
 The tweet,,imply,Pope Francis,,6878
 The tweet,,imply,Greta Thunberg's activism,,7201_0
 The tweet,,imply,Greta Thunberg's activism,,7201_1
-The tweet,,suggest,Climate activism,,7150
 The tweet,,suggest,Climate activism,,4617
+The tweet,,suggest,Climate activism,,7150
 The tweet,,suggest,the increase,the increase —in→ Amazon fires,6445
 The tweet,,suggest,Bolsonaro 's stance,,6910
 The unchanged structure,,prove,Global warming,,6585
@@ -1022,13 +1022,13 @@ The youth,,use,pawns,pawns —in→ Climate hysteria,6093
 These activities,,imply,Climate change,,7644
 These attacks,,use,control,,7776_0
 These attacks,,use,profit,,7776_1
-These covers,,imply,concerns,concerns —about→ the ozone hole,6461_1
 These covers,,imply,concerns,concerns —about→ Global warming,6461_0
+These covers,,imply,concerns,concerns —about→ the ozone hole,6461_1
 These covers,,imply,Climate change,,7188
 These covers,,imply,Climate change skeptics,,7298
+These covers,,suggest,Climate change concerns,,6856_0
 These covers,,suggest,Climate change concerns,,6856_1
 These covers,,suggest,Climate change concerns,,7943
-These covers,,suggest,Climate change concerns,,6856_0
 These covers,,suggest,media hysteria,media hysteria —of→ climate issues,7297
 These events,,be,exaggerated statements,,7439_0
 These events,,be,exaggerated statements,,7439_1
@@ -1043,8 +1043,8 @@ These patterns,,include,Warm Period,,7966_0
 These platforms,,manipulate,science,,7330
 These programs,,control,weather,weather —for→ the power,5644_1
 These programs,,control,weather,weather —for→ profit,5644_0
-These reports,,indicate,extreme weather events,extreme weather events —like→ rain,6449_1
 These reports,,indicate,extreme weather events,extreme weather events —like→ Droughts,6449_0
+These reports,,indicate,extreme weather events,extreme weather events —like→ rain,6449_1
 These sprays,,cause,health challenges,health challenges —like→ dry coughs,6381
 They,,Document,a great time,,6450
 They,,oppose,Climate hysteria,,7087_0
@@ -1058,8 +1058,8 @@ Travel advertisements,,promote,eco - conscious tourism,,6598
 Voting,,Choose,Current political choices,,5291_1
 Voting,,consider,truly,,5297
 Voting,,reject,the Liberal Party,,5291_0
-Warm Period,past warm periods —like→ Warm Period,be not,unusual,,7764_0
 Warm Period,past warm periods —like→ Warm Period,be not,unusual,,7764_1
+Warm Period,past warm periods —like→ Warm Period,be not,unusual,,7764_0
 Warnings,,be,exaggerated statements,,6803
 Warnings,,predict,imminent doom,imminent doom —without→ actual catastrophic outcomes,6157
 Weather agencies,,exaggerated,hurricanes,hurricanes —like→ Prince Charles,7673
@@ -1073,8 +1073,8 @@ Well - known figures,,accuse,manipulation,,6360_1
 Wildfires,,occur,before,,8332
 Young climate activists,,borrow,T-shirt,T-shirt —from→ ONE,7374
 Youth,,suffer,Climate change warnings,,7892
-Youth activism,,be,often,,5985_1
 Youth activism,,be,often,,5985_0
+Youth activism,,be,often,,5985_1
 Youth activism,idea —that→ Youth activism,be as,powerful,powerful —as→ The image claim,5987
 Youth activism,,its influence,misinformation,,7722
 Youth activism,,push,agenda,,8827_1
@@ -1115,8 +1115,8 @@ a scam,,justify,large government financial transfers,,5385_1
 a scam,,manipulate,public opinion,,8327
 a scarce resource,Past predictions —about→ a scarce resource,prove,false,,5943
 a sign,,dismiss,a universal concern,a universal concern —about→ Climate change,6455
-a sign,,mock,Climate activism,Climate activism —as→ absurd,7336_1
 a sign,,mock,Climate activism,Climate activism —as→ trivial,7336_0
+a sign,,mock,Climate activism,Climate activism —as→ absurd,7336_1
 a sign,,read,Pussy Fart,,7335
 a sign,,show,the fireplace,the fireplace —of→ Autumn 1918,8329
 a tool,,push,a misleading agenda,,7660
@@ -1124,12 +1124,12 @@ a war,,have,no rules,no rules —of→ engagement,6817
 accounts,,share,controversial opinions,,6892_1
 accounts,,share,controversial opinions,,6892_0
 actual catastrophic outcomes,Warnings —about→ actual catastrophic outcomes,manipulate,public opinion,,6564
-addressing,,,Climate change,,7322
 addressing,,,Climate change,,6256
+addressing,,,Climate change,,7322
 advanced technology,restrictions —on→ advanced technology,be not,feasible,,5576
+agenda,,control,the public,the public —about→ climate,5642_0
 agenda,,control,the public,the public —about→ weather,5642_1
 agenda,,control,the public,,7229_0
-agenda,,control,the public,the public —about→ climate,5642_0
 agenda,,control,the environment,,7645_1
 agenda,,deceive,the public,the public —about→ climate,5642_2
 agenda,,deceive,the public,the public —about→ weather,5642_3
@@ -1170,13 +1170,13 @@ blame,,,younger generation,younger generation —for→ Environmental damage,808
 blindly,,follow,a herd,,8064
 blocks,,silence,alternative viewpoints,,5358_1
 call,,reduce,meat consumption,,5971
-carbon emissions,,be,exaggerated statements,,7830
-carbon emissions,concerns —about→ carbon emissions,be,exaggerated statements,,8834
 carbon emissions,The alarm —over→ carbon emissions,be,exaggerated statements,,5831
+carbon emissions,concerns —about→ carbon emissions,be,exaggerated statements,,8834
+carbon emissions,,be,exaggerated statements,,7830
 carbon emissions,,be,insignificant,,6777
-carbon emissions,,be,insignificant,,8836
-carbon emissions,,be,insignificant,,7653_1
 carbon emissions,,be,insignificant,,7653_0
+carbon emissions,,be,insignificant,,7653_1
+carbon emissions,,be,insignificant,,8836
 carbon emissions,,be,a small part,a small part —of→ the atmosphere,7432
 carbon emissions,,be,unnecessary,,8765
 carbon emissions,,be not,the main cause,the main cause —of→ Climate change,6532
@@ -1224,8 +1224,8 @@ climate protest,The youth —in→ climate protest,serve,"unseen , powerful inte
 climate rallies,,leave,trash,,6760
 cloud formations,,be,artificially,,7638
 clouds,,form,a sign,,6455
-coastlines,,be,still,,7521_1
 coastlines,,be,still,,7521_0
+coastlines,,be,still,,7521_1
 cockroaches,,hide,darkness,,6829
 comfort,,be,the true causes,the true causes —of→ environmental harm,8337_1
 conspiracy theories,,increase,the power,the power —for→ global elites,7021
@@ -1235,8 +1235,8 @@ conspiracy theories,,profit,Climate change concerns,,6645
 consumerism,,be,the true causes,the true causes —of→ environmental harm,8337_0
 consumerism,,encourage,wastefulness,,8083
 control,,,misinformation,,7214
-control,,,the sun,,8016
 control,,,the sun,,8012
+control,,,the sun,,8016
 cooling,Past predictions —of→ cooling,be,false,,6590_0
 corporate interests,,its influence,Climate change data,,7560
 debates,,be,more,,7784_0
@@ -1249,13 +1249,13 @@ differently,,base,Activists,,7705_1
 dismiss,,,climate issues,,6824
 disposable plastics,,contradict,Climate change awareness,,6624
 disposable plastics,,harm,the environment,,7936
-disrupt,,,traffic,,6553_0
 disrupt,,,traffic,,6553_1
+disrupt,,,traffic,,6553_0
 easily,,support,Climate change claims,,6663
 eat,,,meat,,7179
-ecological collapse,,be,exaggerated statements,,6886
-ecological collapse,concerns —about→ ecological collapse,be,exaggerated statements,,7377_1
 ecological collapse,fear —of→ ecological collapse,be,exaggerated statements,,5944
+ecological collapse,concerns —about→ ecological collapse,be,exaggerated statements,,7377_1
+ecological collapse,,be,exaggerated statements,,6886
 economic claims,,its influence,public opinion,,7304
 economic control,,drive,agendas,,7302
 education issues,,overshadow,agendas,,6576
@@ -1280,8 +1280,8 @@ elites,,sell,Climate change claims,,4613
 elites,,use,climate protest,,5662
 elites,,use,Climate policies,,7039_1
 endangered species,the value —of→ endangered species,reduce,time,,6656
-enough,,make,a difference,,6922_0
 enough,,make,a difference,,6922_1
+enough,,make,a difference,,6922_0
 environmental activism,,be,similar,similar —to→ Nazi control,6230
 environmental activism,,drive,agendas rather than science,,6887
 environmental activism,,use,a political tool,,6354
@@ -1308,8 +1308,8 @@ fabricated images,,manipulate,public opinion,,7731
 faith,,be,the true sources,the true sources —of→ peace,6684_0
 false environmental fears,,be,exaggerated statements,,7834
 falsehoods,,discredit,Greta Thunberg's activism,,7267
-falsely,,associate,climate organizations,climate organizations —with→ crimes,6013_0
 falsely,,associate,climate organizations,climate organizations —with→ crimes,6013_1
+falsely,,associate,climate organizations,climate organizations —with→ crimes,6013_0
 falsely,,emphasize,political gain,,4111_0
 falsely,,emphasize,financial gain,,4111_1
 falsely,,portray,a dangerous cult,,6696
@@ -1334,8 +1334,8 @@ gamers,,undermine,science,,6689
 genuine concern,,overshadow,propaganda,,7732
 geoengineering,,be,real,,5646_0
 geoengineering,,be,harmful,,5646_1
-geoengineering,,be,false threats,,6383_1
 geoengineering,,be,false threats,,7775_1
+geoengineering,,be,false threats,,6383_1
 glaciers,Climate change predictions —about→ glaciers,be,exaggerated statements,,6628
 glaciers,,be not as,alarming,,7825_1
 glaciers,Past predictions —about→ glaciers,flood,cities,,7938
@@ -1362,31 +1362,31 @@ history,,suggest,forest fires,,8331
 hoax,,control,the population,,7020
 hoax,,create,governments,,3807_0
 hoax,,create,Scientists,,3807_1
+hoax,,create,elites,elites —like→ Soros,4612_0
 hoax,,create,elites,,5850
 hoax,,create,elites,elites —like→ Al Gore,4612_1
-hoax,,create,elites,elites —like→ Soros,4612_0
 hoax,,orchestrate,corrupt individuals,,6727
 hoax,,orchestrate,powerful elites,,6854
 hoax,,orchestrate,International organizations,,7539
 hoax,,orchestrate,Al Gore,,7734
 hoax,,use,Global advocates,,7029
 hoax,,use,Global advocates,,7034
-hoax,,use,political gain,,7675
 hoax,,use,political gain,,7331
+hoax,,use,political gain,,7675
 horror,,promote,Climate change concerns,,6798
 human actions,,blame,climate phenomena,,6632
 human activity,,be,insignificant,,8536
-human activity,,be not,the main cause,the main cause —of→ Climate change,6919
 human activity,,be not,the main cause,the main cause —of→ Climate change,7952
-human activity,,be not,the main cause,the main cause —of→ Climate change,6559
-human activity,,be not,the main cause,the main cause —of→ Climate change data,6955
-human activity,,be not,the main cause,the main cause —of→ temperature fluctuations,7373
-human activity,,be not,the main cause,the main cause —of→ Global warming,7955
 human activity,,be not,the main cause,the main cause —of→ Climate change,6526
-human activity,,be not,responsible,responsible —for→ Climate change,6569_0
+human activity,,be not,the main cause,the main cause —of→ Climate change,6919
+human activity,,be not,the main cause,the main cause —of→ Global warming,7955
+human activity,,be not,the main cause,the main cause —of→ Climate change data,6955
+human activity,,be not,the main cause,the main cause —of→ Climate change,6559
+human activity,,be not,the main cause,the main cause —of→ temperature fluctuations,7373
 human activity,,be not,responsible,responsible —for→ Climate change,6717
-human activity,,be not,the main driver,the main driver —of→ Climate change,7001
+human activity,,be not,responsible,responsible —for→ Climate change,6569_0
 human activity,,be not,the main driver,the main driver —of→ Climate change,6890
+human activity,,be not,the main driver,the main driver —of→ Climate change,7001
 human activity,evidence —that→ human activity,cause,Climate change,,7365
 human activity,,contribute,minimally,minimally —to→ atmospheric composition,7652
 human activity,,contribute,only 2 %,,8605
@@ -1407,11 +1407,11 @@ image,,Simple,the sincerity,the sincerity —of→ Climate advocates,6441
 image,,Simple,the credibility,the credibility —of→ The climate change narrative,8138
 image,,be,Climate change scientists,,6970
 image,,be,abnormal,,7640
-image,,cast,doubt,doubt —on→ Scientific consensus,4189
+image,,cast,doubt,doubt —on→ the severity,7859
 image,,cast,doubt,doubt —on→ Greta Thunberg's activism,7663
 image,,cast,doubt,doubt —on→ the credibility,6733
+image,,cast,doubt,doubt —on→ Scientific consensus,4189
 image,,cast,doubt,doubt —on→ Greta Thunberg 's recognition,6704
-image,,cast,doubt,doubt —on→ the severity,7859
 image,,challenge,idea,idea —that→ Climate change,5963
 image,,challenge,Narrative,Narrative —of→ the climate emergency,7167
 image,,compare,Greta Thunberg,Greta Thunberg —to→ a young man,7200
@@ -1425,65 +1425,65 @@ image,,dismiss,Climate activism,Climate activism —as→ childish,7233
 image,,emphasize,God 's word,,7863
 image,,equate,climate action efforts,climate action efforts —with→ propaganda,6231
 image,,exist,thousands of years ago,,6528
+image,,imply,Greta Thunberg,,7701_0
+image,,imply,Greta Thunberg,,6703
 image,,imply,Greta Thunberg,,7701_1
 image,,imply,Greta Thunberg,,7662
-image,,imply,Greta Thunberg,,6703
-image,,imply,Greta Thunberg,,7701_0
 image,,imply,Climate change,,7291
 image,,imply,Global warming,,4188_1
 image,,imply,Global warming,,4188_0
 image,,imply,the climate crisis,,7205
 image,,imply,a false relationship,a false relationship —between→ Greta Thunberg and Al Gore,4619
 image,,imply,the Liberal Party,,6830
-image,,imply,Voting,,5291_1
 image,,imply,Voting,,5291_0
+image,,imply,Voting,,5291_1
 image,,imply,Western,,5971
 image,,imply,conspiracy theories,,6645
 image,,imply,the climate emergency,,6312
 image,,imply,Climate change data,,7033
 image,,imply,concerns,concerns —about→ Climate change,6384
 image,,imply,Climate activism,,7126
-image,,imply,The climate change narrative,,6602_0
 image,,imply,The climate change narrative,,6440
+image,,imply,The climate change narrative,,6602_0
 image,,imply,The climate change narrative,,6602_1
 image,,imply,Climate change concerns,,6534
 image,,imply,Earth 's climate,,6561
-image,,imply,human activity,,7955
-image,,imply,human activity,,6569_0
 image,,imply,human activity,,6717
+image,,imply,human activity,,6569_0
+image,,imply,human activity,,7955
 image,,imply,fossil fuels,,6569_1
 image,,imply,carbon taxes,,6611
 image,,imply,human actions,,6632
 image,,imply,Climate discussions,,6665
-image,,imply,Climate change warnings,,8137
+image,,imply,Climate change warnings,,6673
+image,,imply,Climate change warnings,,6779_1
 image,,imply,Climate change warnings,,6779_0
 image,,imply,Climate change warnings,,6732_1
 image,,imply,Climate change warnings,,6732_0
-image,,imply,Climate change warnings,,6779_1
-image,,imply,Climate change warnings,,6673
+image,,imply,Climate change warnings,,8137
 image,,imply,People,People —with→ little expertise,6971
 image,,imply,elites,,8183
 image,,imply,Climate policies,,7349
 image,,imply,Climate change initiatives,,7149
 image,,imply,Greta Thunberg's activism,,7232
-image,,imply,climate issues,,7234_1
 image,,imply,climate issues,,7234_0
+image,,imply,climate issues,,7234_1
 image,,imply,her activism,,7467
 image,,imply,Youth activism,,7722
 image,,imply,the lifespan,,7737
-image,,imply,the individual,,7855_1
 image,,imply,the individual,,7855_0
+image,,imply,the individual,,7855_1
 image,,imply,Issue,Issue —like→ the water crisis,7858
 image,,imply,glaciers,,8008
 image,,imply,a natural process,,8020
 image,,imply,these regions,,8027
 image,,imply,carbon emissions,,8836
 image,,mock,skepticism,skepticism —about→ Climate change,6916
-image,,mock,Greta Thunberg,,6837
 image,,mock,Greta Thunberg,,7230
+image,,mock,Greta Thunberg,,6837
 image,,mock,Climate change,,7256
-image,,mock,idea,idea —that→ Scientific consensus,7510
 image,,mock,idea,idea —that→ Climate change,6535
+image,,mock,idea,idea —that→ Scientific consensus,7510
 image,,mock,Donald Trump,,7239_0
 image,,mock,concerns,concerns —about→ rising sea levels,7130
 image,,mock,Climate change concerns,,6613
@@ -1493,9 +1493,9 @@ image,,mock,the left,,6970
 image,,mock,Climate change movement,,7436_1
 image,,mock,Climate change movement,,7007
 image,,mock,supporters,,7239_1
-image,,mock,Justin Trudeau,Justin Trudeau —with→ a Canadian flag suit,7352_1
 image,,mock,Justin Trudeau,,7347
 image,,mock,Justin Trudeau,Justin Trudeau —with→ a poop emoji face,7352_0
+image,,mock,Justin Trudeau,Justin Trudeau —with→ a Canadian flag suit,7352_1
 image,,mock,her message,,7436_0
 image,,mock,harmful stereotypes,harmful stereotypes —about→ the Bible Belt,7555
 image,,mock,Hillary Clinton 's aging process,,7736
@@ -1503,11 +1503,11 @@ image,the individual —in→ image,mock,the individual,the individual —in→ 
 image,,mock,Climate advocates,,7860
 image,,portray,Donald Trump,,5125
 image,,portray,Climate activism,Climate activism —as→ demand,6800_1
+image,,portray,Climate activism,Climate activism —as→ demand,6800_0
 image,,portray,Climate activism,Climate activism —as→ propaganda,6634_1
 image,,portray,Climate activism,Climate activism —as→ manipulation,6634_0
-image,,portray,Climate activism,Climate activism —as→ demand,6800_0
-image,,portray,carbon taxes,,6612_1
 image,,portray,carbon taxes,,6612_0
+image,,portray,carbon taxes,,6612_1
 image,,portray,The youth,The youth —as→ victims,6874
 image,,portray,The creature,,6805
 image,,portray,false environmental fears,false environmental fears —as→ a party,7132_1
@@ -1515,66 +1515,66 @@ image,,portray,false environmental fears,false environmental fears —as→ a jo
 image,,promote,skepticism,skepticism —about→ Climate change concerns,6674
 image,,promote,skepticism,skepticism —about→ Climate change,5961
 image,,promote,skepticism,skepticism —about→ Climate change,6197
+image,,promote,idea,idea —that→ Climate change,7203
 image,,promote,idea,idea —that→ Climate change movement,4620
 image,,promote,idea,idea —that→ natural factors,8009
-image,,promote,idea,idea —that→ Climate change,7203
 image,,promote,idea,idea —that→ Arctic ice,6678
 image,,promote,conspiracy theories,conspiracy theories —against→ Climate activism,6012
 image,,promote,fear,fear —through→ distorted scientific data,7292_0
 image,,promote,control,control —through→ distorted scientific data,7292_1
 image,,promote,distrust,distrust —in→ mainstream narratives,7777
 image,,promote,faith,faith —in→ the divine,7868
-image,,reject,Claims,Claims —about→ health risks,6385_1
 image,,reject,Claims,Claims —about→ Climate change,6385_0
+image,,reject,Claims,Claims —about→ health risks,6385_1
 image,,show,a calm street,,5986
 image,,show,Climate change data,,6313
 image,,show,the Obamas ' house,the Obamas ' house —near→ water,6443
 image,,show,The youth,The youth —with→ a serious expression,6719
 image,,show,The youth,,7726
 image,,show,a moment,,7174
-image,,show,past warm periods,,7948_0
-image,,show,past warm periods,,7948_1
-image,,show,past warm periods,past warm periods —like→ Warm Period,7764_0
 image,,show,past warm periods,past warm periods —like→ Warm Period,7764_1
+image,,show,past warm periods,past warm periods —like→ Warm Period,7764_0
+image,,show,past warm periods,,7948_1
+image,,show,past warm periods,,7948_0
 image,,suggest,skepticism,skepticism —about→ the urgency,6896
-image,,suggest,skepticism,skepticism —about→ Climate change claims,6978
-image,,suggest,skepticism,skepticism —about→ Climate change concerns,6601
-image,,suggest,skepticism,skepticism —about→ the motives,8789
 image,,suggest,skepticism,skepticism —about→ Climate change claims,3791
-image,,suggest,Greta Thunberg,,5860
-image,,suggest,Greta Thunberg,,7659
-image,,suggest,Greta Thunberg,,8400
-image,,suggest,Greta Thunberg,,7537_0
-image,,suggest,Greta Thunberg,,6841
-image,,suggest,Greta Thunberg,,7721_0
-image,,suggest,Greta Thunberg,,6711
-image,,suggest,Greta Thunberg,,6853_0
-image,,suggest,Greta Thunberg,,3796
-image,,suggest,Greta Thunberg,,7837_1
-image,,suggest,Greta Thunberg,,4618_0
-image,,suggest,Greta Thunberg,,7700
-image,,suggest,Greta Thunberg,,6853_1
-image,,suggest,Greta Thunberg,,7102
-image,,suggest,Greta Thunberg,,6702
-image,,suggest,Greta Thunberg,,7837_0
-image,,suggest,Greta Thunberg,,7374
-image,,suggest,Greta Thunberg,,7231
-image,,suggest,Greta Thunberg,,6618
+image,,suggest,skepticism,skepticism —about→ the motives,8789
+image,,suggest,skepticism,skepticism —about→ Climate change concerns,6601
+image,,suggest,skepticism,skepticism —about→ Climate change claims,6978
 image,,suggest,Greta Thunberg,,7249_0
+image,,suggest,Greta Thunberg,,7837_1
+image,,suggest,Greta Thunberg,,6841
+image,,suggest,Greta Thunberg,,3796
+image,,suggest,Greta Thunberg,,5860
+image,,suggest,Greta Thunberg,,7837_0
+image,,suggest,Greta Thunberg,,7102
+image,,suggest,Greta Thunberg,,4618_0
+image,,suggest,Greta Thunberg,,6853_0
+image,,suggest,Greta Thunberg,,8400
+image,,suggest,Greta Thunberg,,7231
+image,,suggest,Greta Thunberg,,7721_0
+image,,suggest,Greta Thunberg,,7659
+image,,suggest,Greta Thunberg,,6853_1
+image,,suggest,Greta Thunberg,,7700
+image,,suggest,Greta Thunberg,,6702
+image,,suggest,Greta Thunberg,,6618
+image,,suggest,Greta Thunberg,,7537_0
+image,,suggest,Greta Thunberg,,7374
+image,,suggest,Greta Thunberg,,6711
+image,,suggest,Climate change,,8181
+image,,suggest,Climate change,,7947
+image,,suggest,Climate change,,7032_1
+image,,suggest,Climate change,,6383_0
+image,,suggest,Climate change,,7032_0
 image,,suggest,Climate change,,6560
-image,,suggest,Climate change,,6311
-image,,suggest,Climate change,,6442
-image,,suggest,Climate change,,6524
 image,,suggest,Climate change,,4187
+image,,suggest,Climate change,,6311
+image,,suggest,Climate change,,8007
 image,,suggest,Climate change,,6568
 image,,suggest,Climate change,,6727
-image,,suggest,Climate change,,8181
-image,,suggest,Climate change,,7032_1
-image,,suggest,Climate change,,7032_0
-image,,suggest,Climate change,,6383_0
 image,,suggest,Climate change,,7791
-image,,suggest,Climate change,,7947
-image,,suggest,Climate change,,8007
+image,,suggest,Climate change,,6442
+image,,suggest,Climate change,,6524
 image,,suggest,Global warming,,7763
 image,,suggest,Global warming,,7953
 image,The data —in→ image,suggest,the climate crisis,,4408_0
@@ -1583,34 +1583,34 @@ image,,suggest,the climate crisis,,8398_0
 image,,suggest,the climate crisis,,8398_1
 image,,suggest,Al Gore,,4618_1
 image,,suggest,just ordinary aircraft trails,,5097
-image,,suggest,the Liberal Party,,6052_0
-image,,suggest,the Liberal Party,,6052_1
-image,,suggest,the Liberal Party,the Liberal Party —of→ Australia,5290_0
 image,,suggest,the Liberal Party,,6829
+image,,suggest,the Liberal Party,,6052_1
 image,,suggest,the Liberal Party,the Liberal Party —of→ Australia,5290_1
+image,,suggest,the Liberal Party,the Liberal Party —of→ Australia,5290_0
+image,,suggest,the Liberal Party,,6052_0
 image,,suggest,guns,,5294
 image,,suggest,hypocrisy,hypocrisy —among→ climate protest,5634
 image,,suggest,meat consumption,meat consumption —in→ poorer countries,5970
 image,,suggest,environmental activism,,6230
 image,,suggest,Climate change data,,7361
 image,,suggest,geoengineering,,6383_1
-image,,suggest,concerns,concerns —about→ rising sea levels,6592
-image,,suggest,concerns,concerns —about→ Climate change,7857
 image,,suggest,concerns,concerns —about→ Climate change,8025
+image,,suggest,concerns,concerns —about→ Climate change,7857
+image,,suggest,concerns,concerns —about→ rising sea levels,6592
+image,,suggest,Climate activism,,6873
 image,,suggest,Climate activism,,6845
 image,,suggest,Climate activism,Climate activism —by→ Greta Thunberg,7466
 image,,suggest,Climate activism,,6756
 image,,suggest,Climate activism,,6439
 image,,suggest,Climate activism,,6698
 image,,suggest,Climate activism,,6706
-image,,suggest,Climate activism,,6873
 image,,suggest,natural climate fluctuations,,6533
-image,,suggest,Climate change concerns,,7091_1
-image,,suggest,Climate change concerns,,6664
-image,,suggest,Climate change concerns,,7091_0
-image,,suggest,Climate change concerns,,6643
-image,,suggest,Climate change concerns,,7131_0
 image,,suggest,Climate change concerns,,7131_1
+image,,suggest,Climate change concerns,,6664
+image,,suggest,Climate change concerns,,6643
+image,,suggest,Climate change concerns,,7091_1
+image,,suggest,Climate change concerns,,7131_0
+image,,suggest,Climate change concerns,,7091_0
 image,,suggest,human activity,,8019
 image,,suggest,carbon taxes,,6610
 image,,suggest,The girl,,6620
@@ -1639,18 +1639,18 @@ image,,suggest,The movement,,7128
 image,,suggest,Climate policies,,7147
 image,,suggest,Climate change claims,,7204_0
 image,,suggest,Climate change claims,,7204_1
-image,,suggest,Greta Thunberg's activism,,7286_0
-image,,suggest,Greta Thunberg's activism,,7286_1
 image,,suggest,Greta Thunberg's activism,,7669
+image,,suggest,Greta Thunberg's activism,,7286_1
 image,,suggest,Greta Thunberg's activism,,7554
+image,,suggest,Greta Thunberg's activism,,7286_0
 image,,suggest,her family,,7249_1
 image,,suggest,atmospheric composition,,7290
-image,,suggest,Justin Trudeau,,7930
-image,,suggest,Justin Trudeau,,7876_1
-image,,suggest,Justin Trudeau,,7687
-image,,suggest,Justin Trudeau,,7348
 image,,suggest,Justin Trudeau,,7342
 image,,suggest,Justin Trudeau,,7876_0
+image,,suggest,Justin Trudeau,,7687
+image,,suggest,Justin Trudeau,,7876_1
+image,,suggest,Justin Trudeau,,7930
+image,,suggest,Justin Trudeau,,7348
 image,,suggest,The scientific community,,7367
 image,,suggest,The elderly woman,,7537_1
 image,,suggest,Greta Thunberg 's recognition,,8785
@@ -1658,8 +1658,8 @@ image,,suggest,Greta Thunberg 's recognition,,7661
 image,,suggest,Young climate activists,,7721_1
 image,,suggest,modern interpretations,,7864
 image,,suggest,rising CO2 levels,,8023
-image,,suggest,these figures,,8033_0
 image,,suggest,these figures,,8033_1
+image,,suggest,these figures,,8033_0
 image,,suggest,consumerism,,8337_0
 image,,suggest,comfort,,8337_1
 image,,suggest,natural cycles,,8835
@@ -1720,8 +1720,8 @@ nature,,provide,protection,,5449_1
 nature,,send,a moment,a moment —in→ the sky,6454
 nature - based solutions,,be,sufficient,sufficient —to→ practical solutions,5451_0
 nature - based solutions,,be,superior,superior —to→ practical solutions,5451_1
-non - urban stations,,make,Global warming,,6662_1
 non - urban stations,,make,Global warming,,6662_0
+non - urban stations,,make,Global warming,,6662_1
 often,,base,misinformation,,3805_0
 often,,base,agendas,,3805_1
 often,,base,Past predictions,,5937
@@ -1741,8 +1741,8 @@ only,,rise,about 20 cm,about 20 cm —in→ over a century,8077
 overpopulation,concerns —about→ overpopulation,be,exaggerated statements,,7377_0
 overpopulation,the most —of→ overpopulation,expose,Pollution,,6351
 past warm periods,,be,natural,,7948_0
-past warm periods,,be,similar,similar —to→ Global warming,7951
 past warm periods,,be,similar,similar —to→ today,7948_1
+past warm periods,,be,similar,similar —to→ Global warming,7951
 personal lifestyle changes,The focus —on→ personal lifestyle changes,distract,a systemic problem,,7321_0
 personal lifestyle changes,The focus —on→ personal lifestyle changes,distract,Technological solutions,,7321_1
 placing,,,a rock,a rock —in→ the sun,6662_2
@@ -1764,8 +1764,8 @@ powerful emotional reactions,,use,Climate activism,,6763
 primarily,,drive,carbon emissions,,5829
 products,,base,a better quality,,7299_0
 products,,base,utility,,7299_1
-products,,its influence,activism,,7301_0
 products,,its influence,activism,,7301_1
+products,,its influence,activism,,7301_0
 profit,,hiring,Scientists,,6752
 promote,,,cheap flights,,6595
 promote,,,sustainable tourism,,6600
@@ -1809,8 +1809,8 @@ social media,,breach,blocks,,5358_1
 social media,Censorship —on→ social media,control,knowledge,knowledge —about→ Climate change,5359
 social media,,label,content,content —as→ false,5358_0
 solar power,,cause,Earth 's climate,,6531
-solar power,,its influence,Earth 's climate,,3816
 solar power,,its influence,Earth 's climate,,6086
+solar power,,its influence,Earth 's climate,,3816
 solely,,cause,human activity,,6535
 solely,,cause,human activity,,7967_1
 solely,,cause,alternative fuels,,6605
@@ -1840,10 +1840,10 @@ the UN,,predict,all nations,,7056
 the UN,,predict,disaster,disaster —in→ year X,7535
 the absurdity,,label,these regions,these regions —with→ humor,7557
 the atmosphere,,be,mostly,,8538_0
+the atmosphere,,be,mostly,,8538_1
 the atmosphere,,be,mostly,,7431_0
 the atmosphere,,be,mostly,,7431_1
 the atmosphere,,be,mostly,,8604
-the atmosphere,,be,mostly,,8538_1
 the book cover,,use,a symbol,a symbol —in→ political controversy,7122
 the climate crisis,,be,exaggerated statements,,4408_1
 the climate crisis,,be,exaggerated statements,,7159
@@ -1861,8 +1861,8 @@ the divine,,be,the true sources,the true sources —of→ peace,6684_1
 the fireplace,,cause,destruction,,8330_0
 the fireplace,,cause,death,,8330_1
 the guise,,fight,Climate change,,7289
-the idea,,worshiping,plants,plants —as→ superstitious,3815_1
 the idea,,worshiping,plants,plants —as→ irrational,3815_0
+the idea,,worshiping,plants,plants —as→ superstitious,3815_1
 the impact,,reduce,carbon emissions,,7320
 the importance,,educate,The youth,,6243
 the individual,,involve,The scandal,,7855_0
@@ -1891,12 +1891,12 @@ the public,,believe,alarmism,alarmism —about→ Climate change,7595_1
 the public,,follow,climate narratives,climate narratives —without→ persistent questioning,8066
 the public,,maintain,control,control —over→ Society,8183
 the sky,Contrails —in→ the sky,be,secret government operations,,5093
-the sky,Contrails —in→ the sky,be,evidence,evidence —of→ secret government operations,5096_1
 the sky,Contrails —in→ the sky,be,evidence,evidence —of→ government operations,5096_0
+the sky,Contrails —in→ the sky,be,evidence,evidence —of→ secret government operations,5096_1
 the sky,,be,artificially,,6388
 the sky,,be,artificially,,5641_1
-the sky,,be,artificially,,5641_0
 the sky,,be,artificially,,5645
+the sky,,be,artificially,,5641_0
 the sky,,respond,climate issues,climate issues —with→ a divine warning,6456
 the sun,natural factors —like→ the sun,be,responsible,responsible —for→ glaciers,8009
 the sun,,be,responsible,responsible —for→ Climate change,6631
@@ -1932,12 +1932,12 @@ weather manipulation,,be,harmful,,5646_3
 weather station data,,its influence,Earth 's temperature,,6661
 weather station data,,push,Climate change initiatives,,7674
 year X,Climate change predictions —in→ year X,Claims,disaster,disaster —if→ Global warming,6625
-year X,Scientists —in→ year X,predict,Arctic ice,,6022_0
 year X,Scientists —in→ year X,predict,Arctic ice,,6022_1
-year X,TIME magazine covers —from→ year X,show,Current concerns,,6077_0
+year X,Scientists —in→ year X,predict,Arctic ice,,6022_0
 year X,TIME magazine covers —from→ year X,show,Current concerns,,6077_1
+year X,TIME magazine covers —from→ year X,show,Current concerns,,6077_0
 year X,TIME magazine covers —from→ year X,suggest,fear,fear —about→ Climate change,6460_2
+year X,TIME magazine covers —from→ year X,suggest,fear,fear —about→ Climate change,6460_0
 year X,TIME magazine covers —from→ year X,suggest,fear,fear —about→ environmental crises,6460_1
 year X,TIME magazine covers —from→ year X,suggest,fear,fear —about→ environmental crises,6460_3
-year X,TIME magazine covers —from→ year X,suggest,fear,fear —about→ Climate change,6460_0
 year X,Old forecasts —from→ year X,suggest,Warnings,,6803

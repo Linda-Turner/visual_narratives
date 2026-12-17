@@ -268,7 +268,7 @@ def create_and_save_ego_graph(
         event_type: str,
         user_type: str,
         egoless : bool = True,
-        draw : bool = False
+        draw : bool = True
     ) -> nx.Graph:  
     """
     Create and save an ego graphs in JSON format based on graph.

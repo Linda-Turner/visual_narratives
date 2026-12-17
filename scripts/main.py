@@ -141,8 +141,8 @@ def build_visual_narratives(
     merged_df.to_csv(os.path.join(data_output_dir, 'processed_data.csv'), index=False)
 
     # Create narrative graph
-    event_types = [merged_df['event'].unique().tolist()[1]]
-    usr_types = [merged_df['usr_type'].unique().tolist()[1]]
+    event_types = merged_df['event'].unique().tolist()
+    usr_types = merged_df['usr_type'].unique().tolist()
     name2graph = create_and_save_multiple_graphs(merged_df, graphs_output_dir,event_types,usr_types)
     additional_info_graphs = create_and_save_multiple_graphs(merged_df, graphs_output_dir,event_types,usr_types, only_verbs_labels=False)
     save_additional_info(additional_info_graphs, graphs_output_dir)
